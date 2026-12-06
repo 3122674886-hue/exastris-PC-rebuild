@@ -1,0 +1,110 @@
+{
+ "baselineMB": 5872.6,
+ "oldRulesMB": 7849.8,
+ "newRulesMB": 7623.7,
+ "fixDeltaMB": -226.1,
+ "measuredOldGB": 5.26,
+ "roles": {
+  "baseline": {
+   "Color": {
+    "files": 9396,
+    "mpx": 2924.2,
+    "mb": 3899.0
+   },
+   "Mask": {
+    "files": 386,
+    "mpx": 350.7,
+    "mb": 233.8
+   },
+   "Vat": {
+    "files": 25,
+    "mpx": 18.0,
+    "mb": 144.0
+   },
+   "Normal": {
+    "files": 4,
+    "mpx": 0.0,
+    "mb": 0.0
+   },
+   "Lightmap": {
+    "files": 1471,
+    "mpx": 1544.8,
+    "mb": 1544.8
+   },
+   "UI": {
+    "files": 88,
+    "mpx": 38.3,
+    "mb": 51.0
+   }
+  },
+  "old": {
+   "Color": {
+    "files": 9454,
+    "mpx": 2951.7,
+    "mb": 3935.6
+   },
+   "Mask": {
+    "files": 857,
+    "mpx": 626.8,
+    "mb": 417.9
+   },
+   "Vat": {
+    "files": 50,
+    "mpx": 33.8,
+    "mb": 270.5
+   },
+   "Normal": {
+    "files": 1262,
+    "mpx": 1209.4,
+    "mb": 1612.5
+   },
+   "Lightmap": {
+    "files": 1471,
+    "mpx": 1544.8,
+    "mb": 1544.8
+   },
+   "UI": {
+    "files": 102,
+    "mpx": 51.4,
+    "mb": 68.5
+   }
+  },
+  "new": {
+   "Color": {
+    "files": 9463,
+    "mpx": 2966.8,
+    "mb": 3955.7
+   },
+   "Mask": {
+    "files": 866,
+    "mpx": 630.5,
+    "mb": 420.4
+   },
+   "Normal": {
+    "files": 1270,
+    "mpx": 1222.5,
+    "mb": 1630.0
+   },
+   "Lightmap": {
+    "files": 1471,
+    "mpx": 1544.8,
+    "mb": 1544.8
+   },
+   "Vat": {
+    "files": 13,
+    "mpx": 0.3,
+    "mb": 2.2
+   },
+   "Vfx": {
+    "files": 11,
+    "mpx": 1.5,
+    "mb": 2.0
+   },
+   "UI": {
+    "files": 102,
+    "mpx": 51.4,
+    "mb": 68.5
+   }
+  }
+ }
+}

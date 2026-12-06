@@ -1,0 +1,115 @@
+{
+ "report": "D:\\Desktop\\ExAstris\\out\\p5\\tex\\run_full.json",
+ "source": "D:/Desktop/ExAstris/tmp/texfull_src",
+ "buildTarget": "StandaloneWindows64",
+ "ok": 11370,
+ "failed": 0,
+ "totalMs": 3972512,
+ "meanSec": 0.3489,
+ "p50Sec": 0.267,
+ "p95Sec": 1.002,
+ "maxSec": 4.03,
+ "formats": {
+  "BC7": 9484,
+  "BC4": 386,
+  "RGBAHalf": 1496,
+  "BC5": 4
+ },
+ "roles": {
+  "Color": 9396,
+  "Mask": 386,
+  "Vat": 25,
+  "Normal": 4,
+  "Lightmap": 1471,
+  "UI": 88
+ },
+ "basePixels": 4710234016,
+ "astcBytes": 3154354464,
+ "bcBytes": 20584251680,
+ "astcGB": 2.94,
+ "bcGB": 19.17,
+ "ratio": 6.526,
+ "failures": [],
+ "slowest": [
+  {
+   "name": "T_VIL_Box_003_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 4026,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_Vehicle_001_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3918,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "sactx-1-2048x2048-ASTC 6x6-FindNewSceneAtlas-21060c4b.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3746,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "sactx-0-2048x2048-ASTC 6x6-FindNewSceneAtlas-21060c4b.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3712,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_hero_04_body_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3683,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_npc_m_1002_body_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3595,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_C03_MainCityTown_Door_001_01_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3548,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_boss_1008_hair_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3547,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_hero_02_wp_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3533,
+   "w": 2048,
+   "h": 2048
+  },
+  {
+   "name": "T_boss_1003_2_body_DO.png",
+   "role": "Color",
+   "detail": "BC7|srgb=True|mips=True|stream=True|max=2048|override=True",
+   "ms": 3491,
+   "w": 2048,
+   "h": 2048
+  }
+ ]
+}

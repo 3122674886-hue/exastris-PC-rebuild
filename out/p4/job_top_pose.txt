@@ -1,0 +1,1 @@
+-1010,80,190|-1089.2,-65.4,111.9|45|D:\Desktop\ExAstris\out\p4\main_scene_top.png

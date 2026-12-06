@@ -1,0 +1,8 @@
+fail assets/res/prefabs/effect/role/hero04/p_char_hero04_exskill1_triangle03_02.prefab.ab EffectLevelController error unpack_from requires a buffer of at least 341 bytes for unpacking 1 bytes at offset 340 (actual buffer size is 340)
+{
+ "objects": 48,
+ "same": 47,
+ "diff": 0,
+ "fail": 1,
+ "tree_exact": 48
+}

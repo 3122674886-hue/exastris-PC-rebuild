@@ -1,0 +1,76 @@
+# Regenerable / proprietary-heavy trees are ignored by default.
+#
+# Everything under raw/ can be re-downloaded (APK 1.34 GB from the store, the
+# rest from the game's own hot-update CDN) and everything under out/ assets is
+# re-derivable from raw/ with work/export.py.  They are Tencent's copyrighted
+# content; keep them out of git unless you have a reason to version them.
+#
+# If you DO want them versioned through Git LFS: delete the two lines below,
+# run `git lfs install`, then `git add raw out/assets` - .gitattributes already
+# routes every binary extension through LFS.
+/raw/
+/out/assets/
+
+# Rebuildable intermediates
+/out/logs/
+/out/p2/scan/
+/out/tmp/
+tmp/*
+# Audit reports under tmp/audit/ are deliverables, not rebuildable intermediates:
+# keep ONLY the .md reports in git, keep their scratch data (py/json/png/raw/npy/
+# whl/asm/...) out. NOTE: must be `tmp/*` (contents) not `tmp/` (directory) -
+# git cannot re-include a file whose parent directory is excluded. And
+# `tmp/audit/**` is required, otherwise un-ignoring the directory un-ignores
+# everything under it.
+!tmp/audit/
+tmp/audit/**
+!tmp/audit/**/
+!tmp/audit/**/*.md
+demo/*/resources/*.asar
+
+# Derived, large, or regenerable by other scripts
+/out/media/
+/out/gamedata/
+/out/il2cpp/disasm/
+/out/il2cpp/pseudo/
+
+# 1.3 GB, rebuilt by `python work/p2_build.py all`; use `git add -f` (LFS) if you want it versioned
+/out/p2/exastris.sqlite
+/out/p2/exastris.sqlite-wal
+/out/p2/exastris.sqlite-shm
+
+# work/ holds ~12 GB of Ghidra project scratch, a JDK, wheels and decoded
+# metadata copies. Only the scripts (and the Ghidra exporter sources) are worth
+# versioning.
+/work/**
+!/work/*.py
+!/work/*.md
+!/work/*.ps1
+!/work/ghidra/
+!/work/ghidra/*.java
+
+# Python
+__pycache__/
+*.pyc
+
+# Editor / OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# TypeTree synthetic stage: typetree.json is the artifact, the rest is rebuilt
+/out/p2/tt/samples.jsonl
+/out/p2/tt/scan_*.jsonl
+/out/p2/tt/fit5.log
+
+# Vendored wheels (recreated by work/unzip_wheels.py from the download cache)
+/pylibs/
+
+# Derived bulk exports (rebuilt by `python work/p2_build.py export`)
+/out/p2/files.tsv.gz
+/out/p2/assets.jsonl
+/out/p2/bundles.jsonl
+
+# share branch only: demo build snapshots are NOT published (Tencent assets + 561 MB)
+demo/build-*/

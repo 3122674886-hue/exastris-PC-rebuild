@@ -1,0 +1,4 @@
+   4 Transform                      objs=6   ok
+  20 Camera                         objs=6   insert pad at 16
+  23 MeshRenderer                   objs=3   unfixable
+  65 BoxCollider                    objs=3   insert pad at 2

@@ -1,0 +1,707 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-ASUS"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.12.0+3acf7bc
+  Session Id:              f4ca769ecd1d48abbfa9908d827de791
+  Correlation Id:          ed010d23b7bde486e15fac896979d1c2
+  External correlation Id: 3538631592644698979
+  Machine Id:              AA9uMFbuhH40GoN53c9VBgERbx4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ASUS" (connect: 0.00s, validation: 0.04s, handshake: 3.57s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-ASUS-notifications"
+Entitlement-based licensing initiated
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+Built from '2020.3/china_unity/release' branch; Version is '2020.3.45f1c1 (562c32a43b4f) revision 5647410'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 16003 MB
+[Licensing::Client] Successfully resolved entitlements
+[Licensing::Module] Serial number assigned to: "F4-8FTC-CE2R-5RCY-4WJ9-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Package Manager] Server::Start -- Port 55919 was selected
+
+COMMAND LINE ARGUMENTS:
+D:\tools\unity_dl\Unity 2020.3.45f1c1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+D:\tools\test\p4native\export2\ExportedProject
+-executeMethod
+NativeProbe.Run
+-logFile
+D:/Desktop/ExAstris/out/p4/log_aligned.log
+Successfully changed project path to: D:\tools\test\p4native\export2\ExportedProject
+D:/tools/test/p4native/export2/ExportedProject
+Using Asset Import Pipeline V2.
+Player connection [23344] Host "[IP] 10.7.216.162 [Port] 55497 [Flags] 2 [Guid] 3690222660 [EditorId] 3690222660 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-NH7R1FAQ) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [23344] Host "[IP] 10.7.216.162 [Port] 55497 [Flags] 2 [Guid] 3690222660 [EditorId] 3690222660 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-NH7R1FAQ) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+AS: AutoStreaming module initializing.[Licensing::Client] Successfully resolved entitlements
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Done checking package constraints in 0.00s seconds
+[Package Manager] 
+Registered 33 packages:
+  Built-in packages:
+    com.unity.modules.ai@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.umbra@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.umbra@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+    com.unity.modules.uielementsnative@1.0.0 (location: D:\tools\test\p4native\export2\ExportedProject\Library\PackageCache\com.unity.modules.uielementsnative@1.0.0)
+
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.16s seconds
+Refreshing native plugins compatible for Editor in 3.58 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.45f1c1 (562c32a43b4f)
+[Subsystems] Discovering subsystems at path D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/tools/test/p4native/export2/ExportedProject/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:   
+    VRAM:     7956 MB
+    Driver:   32.0.16.1714
+[Licensing::Client] Successfully resolved entitlements
+Initialize mono
+Mono path[0] = 'D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/Managed'
+Mono path[1] = 'D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56140
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.000920 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 2.04 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.565 seconds
+Domain Reload Profiling:
+	ReloadAssembly (565ms)
+		BeginReloadAssembly (70ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (398ms)
+			LoadAssemblies (69ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (174ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (30ms)
+			SetupLoadedEditorAssemblies (117ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (2ms)
+				BeforeProcessingInitializeOnLoad (5ms)
+				ProcessInitializeOnLoadAttributes (54ms)
+				ProcessInitializeOnLoadMethodAttributes (53ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Validating Project structure ... 0.008336 seconds.
+[Licensing::Client] Successfully resolved entitlements
+
+LICENSE SYSTEM [2026125 10:49:21] Next license update check is after 2026-12-06T02:49:15
+
+Shader import version has changed; will reimport all shaders...
+Upgrading shader files ...0.003871 seconds.
+Application.AssetDatabase Initial Script Refresh Start
+Registering precompiled user dll's ...
+Registered in 0.000016 seconds.
+AssetDatabase: script compilation time: 0.020028s
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 0.05 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.705 seconds
+Domain Reload Profiling:
+	ReloadAssembly (706ms)
+		BeginReloadAssembly (142ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (4ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (13ms)
+		EndReloadAssembly (518ms)
+			LoadAssemblies (33ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (203ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (33ms)
+			SetupLoadedEditorAssemblies (147ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (4ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (0ms)
+				BeforeProcessingInitializeOnLoad (27ms)
+				ProcessInitializeOnLoadAttributes (108ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (1ms)
+Platform modules already initialized, skipping
+RefreshInfo: InitialScriptRefreshV2(NoUpdateAssetOptions) scanfilter:  ... 1 filters
+RefreshProfiler: Total: 866.414ms
+	InvokeBeforeRefreshCallbacks: 0.189ms
+	ApplyChangesToAssetFolders: 0.029ms
+	Scan: 10.124ms
+	OnSourceAssetsModified: 0.000ms
+	InitializeImportedAssetsSnapshot: 0.098ms
+	GetAllGuidsForCategorization: 0.024ms
+	CategorizeAssets: 1.915ms
+	ImportAndPostprocessOutOfDateAssets: 838.759ms (817.917ms without children)
+		CompileScripts: 20.771ms
+		PostProcessAllAssets: 0.000ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.021ms
+		InitializingProgressBar: 0.003ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.023ms
+		RestoreLoadedAssetsState: 0.024ms
+	ReloadSourceAssets: 0.036ms
+	UnloadImportedAssets: 0.002ms
+	Hotreload: 0.642ms
+	FixTempGuids: 0.003ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.000ms
+	UnloadStreamsBegin: 0.158ms
+	LoadedImportedAssetsSnapshotReleaseGCHandles: 0.002ms
+	GetLoadedSourceAssetsSnapshot: 0.049ms
+	PersistCurrentRevisions: 0.071ms
+	UnloadStreamsEnd: 0.363ms
+	GenerateScriptTypeHashes: 0.005ms
+	Untracked: 13.949ms
+Application.AssetDatabase Initial Script Refresh End
+Application.AssetDatabase.Refresh Start
+Registering precompiled user dll's ...
+Registered in 0.000026 seconds.
+Refresh completed in 0.018013 seconds.
+RefreshInfo: RefreshV2(ForceSynchronousImport) scanfilter: 
+RefreshProfiler: Total: 17.999ms
+Application.AssetDatabase.Refresh End
+RefreshInfo: StopAssetImportingV2(ForceSynchronousImport) scanfilter: 
+RefreshProfiler: Total: 2.381ms
+Registering precompiled user dll's ...
+Registered in 0.000037 seconds.
+Refresh completed in 0.037689 seconds.
+RefreshInfo: RefreshV2(NoUpdateAssetOptions) scanfilter: 
+RefreshProfiler: Total: 37.670ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.07 seconds
+Initializing Unity extensions:
+Unloading 38 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 51.8 MB.
+System memory in use after: 50.6 MB.
+
+Unloading 54 unused Assets to reduce memory usage. Loaded Objects now: 526.
+Total: 5.041800 ms (FindLiveObjects: 0.035600 ms CreateObjectMapping: 0.005800 ms MarkObjects: 4.383700 ms  DeleteObjects: 0.615500 ms)
+
+ProgressiveSceneManager::Cancel()
+[NP] map: materials=93 nodes=1140 atlases=46
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:84)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 84)
+
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 56.9 MB.
+System memory in use after: 56.0 MB.
+
+Unloading 6723 unused Assets to reduce memory usage. Loaded Objects now: 533.
+Total: 3.555300 ms (FindLiveObjects: 0.203100 ms CreateObjectMapping: 0.091700 ms MarkObjects: 2.130700 ms  DeleteObjects: 1.129000 ms)
+
+[Licensing::Client] Successfully resolved entitlements
+[NP] materials=93 albedo ok=84 normal ok=63 decal=6 cloud=4 water=2 terrain(T4M)=2 splatTex=8 splatMissing=0 missing albedo=0
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:BuildMaterials (bool) (at Assets/Editor/NativeProbe.cs:548)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:93)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 548)
+
+[NP] first material shader=ExAstris/BakeryLit supported=True passes=2
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:BuildMaterials (bool) (at Assets/Editor/NativeProbe.cs:553)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:93)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 553)
+
+[NP] globals set, envPano=sky_pano.png
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:SetGlobals () (at Assets/Editor/NativeProbe.cs:601)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:94)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 601)
+
+[NP] tables: names=1012 xform=964 pos=963
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:109)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 109)
+
+[NP] lm=none MS_C01_RS_Station_Door_001_01_02 kind=light : lamp plane: no albedo, white _MainTex is its emissive stand-in; a bake tone only darkens it
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none MS_C01_RS_Station_Door_001_01_02 kind=light : lamp plane: no albedo, white _MainTex is its emissive stand-in; a bake tone only darkens it
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none P_C01_RS_Station_Room_E_Wall_007_Light kind=plain : no baked instance for this material/kind (need >= 5) (DefaultMaterial=0)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none P_C01_RS_Station_Crane_Water_001 kind=water : ExAstris/Water alpha:fade surface shader consumes no lightmap
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none P_C01_RS_Station_Crane_Water_001 (1) kind=water : ExAstris/Water alpha:fade surface shader consumes no lightmap
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none P_POI_RailwayStation_1_Terrain_001_01 kind=terrain : own bakery entry Map_C01_POI_RailwayStation_1_Env_LMA0_final
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none P_POI_RailwayStation_1_Terrain_001_02 kind=terrain : own bakery entry Map_C01_POI_RailwayStation_1_Env_LMA19_final
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none Plane kind=plain : no baked instance for this material/kind (need >= 5) (M_Smoke350_00_50=0)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (1)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (2)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (3)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (4)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (5)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (6)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (7)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (8)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] unbound (hidden): P_VolumetricFogBoxArea (9)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:174)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 174)
+
+[NP] lm=none P_C01_Clouds_001_01 kind=cloud : ExAstris/Cloud is an unlit pass, consumes no lightmap
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] lm=none P_C01_Clouds_001_01 (1) kind=cloud : ExAstris/Cloud is an unlit pass, consumes no lightmap
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:268)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 268)
+
+[NP] renderers=1130 sky=13 bound=1120 (99.1%) byName=1120 byXform=0 byPos=0 byNear=0 unbound=10
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:284)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 284)
+
+[NP] kind=plain materials=79 renderers=1050 shaders=ExAstris/BakeryLit=1005 ExAstris/BakeryDecal=45 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:304)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 304)
+
+[NP] kind=light materials=1 renderers=17 shaders=ExAstris/BakeryLit=17 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:304)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 304)
+
+[NP] kind=water materials=2 renderers=15 shaders=ExAstris/Water=15 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:304)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 304)
+
+[NP] kind=billboard materials=5 renderers=26 shaders=ExAstris/BakeryLit=26 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:304)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 304)
+
+[NP] kind=terrain materials=2 renderers=2 shaders=ExAstris/BakeryLit=2 (EXA_T4M 2 mats)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:304)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 304)
+
+[NP] kind=cloud materials=4 renderers=10 shaders=ExAstris/Cloud=10 
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:304)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 304)
+
+[NP] lightmap: rect=1054 const=4 none=62 | none by kind: light=17 plain=18 water=15 terrain=2 cloud=10
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:309)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 309)
+
+[NP] renderer types: MeshRenderer=1143 ParticleSystemRenderer=22 | disabled(non-mesh, broken shader)=22
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:329)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 329)
+
+[NP] shaders: ExAstris/BakeryLit=1314 ExAstris/BakeryDecal=47 ExAstris/Water=15 ExAstris/Cloud=10
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:346)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 346)
+
+[NP] big[0] P_C01_Clouds_002_03 ext=(1597.5, 929.2, 755.8) center=(-3066.8, 808.5, 3775.7) mat=M_C01_Clouds_002_03
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:349)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 349)
+
+[NP] big[1] P_C01_Clouds_002_03 (1) ext=(746.1, 914.6, 1550.8) center=(4274.6, 1712.5, -3617.5) mat=M_C01_Clouds_002_03
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:349)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 349)
+
+[NP] big[2] P_C01_Clouds_002_01 (1) ext=(483.0, 954.7, 1336.7) center=(-4033.9, 1101.4, 1334.0) mat=M_C01_Clouds_002_01
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:349)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 349)
+
+[NP] big[3] P_C01_Clouds_002_05 ext=(542.0, 700.7, 1455.1) center=(3185.1, 1349.9, -2883.7) mat=M_C01_Clouds_002_05
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:349)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 349)
+
+[NP] big[4] P_C01_Clouds_002_01 (2) ext=(1018.4, 847.6, 1004.8) center=(-2146.9, 1170.4, -1846.1) mat=M_C01_Clouds_002_01
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:349)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 349)
+
+[NP] bound-name==go-name: 1120, differ: 0, missing mesh file: 0, no lightmap: 62, multi-material: 154
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:353)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 353)
+
+[NP] sky=ExAstris/SkyPano 4096x2048 yaw=0.0 exp=1.00 shaderSupported=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:SetupSky (UnityEngine.Camera) (at Assets/Editor/NativeProbe.cs:697)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:391)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 697)
+
+[NP] post=on bloom=0.55 threshold=0.85 exposure=0.55 sat=1.20 lift=0.00 high=0.86 sky=mainsky hdr=True
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:417)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 417)
+
+[NP] device=Direct3D11 'Direct3D 11.0 [level 11.1]' cs=Gamma cam=640x480 cull=-1 active=True px(960,540)=RGBA(0.373, 0.412, 0.416, 1.000) px(5,5)=RGBA(0.286, 0.369, 0.075, 1.000)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:424)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 424)
+
+[NP] wrote D:/Desktop/ExAstris/out/p4/native_aligned.png
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:430)
+
+(Filename: Assets/Editor/NativeProbe.cs Line: 430)
+
+[Performance] WinEditorMain                                               :        1 samples, Peak.  4.76 s (1.0x), Avg.  4.76 s, Total. 4.761 s (24.4%)
+[Performance] WinEditorMain.ConfigureCrashHandler                         :        1 samples, Peak.  12.8 us (1.0x), Avg.  12.8 us, Total. 12.80 us (0.0%)
+[Performance] WinEditorMain.CurlRequestInitialize                         :        1 samples, Peak.   723 us (1.0x), Avg.   723 us, Total. 723.2 us (0.0%)
+[Performance] WinEditorMain.SetupLogFile                                  :        1 samples, Peak.   184 us (1.0x), Avg.   184 us, Total. 183.6 us (0.0%)
+[Performance] WinEditorMain.RunNativeTestsIfRequiredAndExit               :        1 samples, Peak. 100.0 ns (1.0x), Avg. 100.0 ns, Total. 100.00 ns (0.0%)
+[Performance] WinEditorMain.Licensing                                     :        1 samples, Peak.  4.70 s (1.0x), Avg.  4.70 s, Total. 4.701 s (24.1%)
+[Performance] WinEditorMain.InitializeCrashHandler                        :        1 samples, Peak.  22.4 ms (1.0x), Avg.  22.4 ms, Total. 22.43 ms (0.1%)
+[Performance] WinEditorMain.CreateApplication                             :        1 samples, Peak.   126 us (1.0x), Avg.   126 us, Total. 125.5 us (0.0%)
+[Performance] Application.InitializeProject                               :        1 samples, Peak.  4.61 s (1.0x), Avg.  4.61 s, Total. 4.613 s (23.6%)
+[Performance] Application.PackageManager.StartServer                      :        1 samples, Peak.  10.3 ms (1.0x), Avg.  10.3 ms, Total. 10.31 ms (0.1%)
+[Performance] Application.AcquireProjectLock                              :        1 samples, Peak.  2.35 ms (1.0x), Avg.  2.35 ms, Total. 2.349 ms (0.0%)
+[Performance] Application.InitializeEngineNoGraphics                      :        1 samples, Peak.  35.5 ms (1.0x), Avg.  35.5 ms, Total. 35.46 ms (0.2%)
+[Performance] Application.PackageManager.Initialize                       :        1 samples, Peak.  1.57 s (1.0x), Avg.  1.57 s, Total. 1.571 s (8.0%)
+[Performance] CurlRequestCheck                                            :       27 samples, Peak.  57.4 us (7.8x), Avg.  7.39 us, Total. 199.5 us (0.0%)
+[Performance] VersionControl.Task.Wait                                    :        1 samples, Peak.  7.40 us (1.0x), Avg.  7.40 us, Total. 7.400 us (0.0%)
+[Performance] Application.EngineGraphics.Initialize                       :        1 samples, Peak.   449 ms (1.0x), Avg.   449 ms, Total. 448.8 ms (2.3%)
+[Performance] Application.GI.Initialize                                   :        1 samples, Peak.  2.58 ms (1.0x), Avg.  2.58 ms, Total. 2.581 ms (0.0%)
+[Performance] Application.LoadAllDefaultResourcesFromEditor               :        1 samples, Peak.  1.64 ms (1.0x), Avg.  1.64 ms, Total. 1.640 ms (0.0%)
+[Performance] Application.LoadMonoAssemblies                              :        1 samples, Peak.   591 ms (1.0x), Avg.   591 ms, Total. 590.5 ms (3.0%)
+[Performance] RestoreManagedReferences                                    :        2 samples, Peak.  85.1 ms (2.0x), Avg.  42.6 ms, Total. 85.11 ms (0.4%)
+[Performance] ProcessService.EditorAfterLoadAllAssemblies                 :        2 samples, Peak.   287 us (1.1x), Avg.   272 us, Total. 544.2 us (0.0%)
+[Performance] Application.ReadLicenseInfo                                 :        1 samples, Peak.   113 ms (1.0x), Avg.   113 ms, Total. 112.9 ms (0.6%)
+[Performance] Application.InitialScriptRefresh                            :        1 samples, Peak.   868 ms (1.0x), Avg.   868 ms, Total. 868.2 ms (4.4%)
+[Performance] Compiling Scripts                                           :        1 samples, Peak.  20.7 ms (1.0x), Avg.  20.7 ms, Total. 20.73 ms (0.1%)
+[Performance] Application.AssetDatabase.Refresh                           :        1 samples, Peak.  18.1 ms (1.0x), Avg.  18.1 ms, Total. 18.15 ms (0.1%)
+[Performance] AssetDatabase.Refresh                                       :        1 samples, Peak.  18.1 ms (1.0x), Avg.  18.1 ms, Total. 18.10 ms (0.1%)
+[Performance] Application.ImportAssetsWithMismatchingAssetImporterVersion :        1 samples, Peak.  71.1 ms (1.0x), Avg.  71.1 ms, Total. 71.08 ms (0.4%)
+[Performance] Application.SyncCurrentColorSpace                           :        1 samples, Peak.  89.9 ms (1.0x), Avg.  89.9 ms, Total. 89.90 ms (0.5%)
+[Performance] Application.OnUsbDevicesChanged                             :        1 samples, Peak.  3.98 ms (1.0x), Avg.  3.98 ms, Total. 3.976 ms (0.0%)
+[Performance] Application.AssetInstanceCacheUpdate                        :        1 samples, Peak.   400 ns (1.0x), Avg.   400 ns, Total. 400.0 ns (0.0%)
+[Performance] Application.UnityExtensions.Initialize                      :        1 samples, Peak.   397 us (1.0x), Avg.   397 us, Total. 397.2 us (0.0%)
+[Performance] Application.InitializeManagedCompilationPipeline            :        1 samples, Peak.  5.03 ms (1.0x), Avg.  5.03 ms, Total. 5.031 ms (0.0%)
+[Performance] Application.ExecuteStartups                                 :        1 samples, Peak.  80.2 ms (1.0x), Avg.  80.2 ms, Total. 80.24 ms (0.4%)
+[Performance] Gizmo.RebuildRenderers                                      :        1 samples, Peak.  76.3 ms (1.0x), Avg.  76.3 ms, Total. 76.27 ms (0.4%)
+[Performance] Gizmo.AddGizmoRenderers                                     :       19 samples, Peak.  1.60 ms (10.8x), Avg.   149 us, Total. 2.831 ms (0.0%)
+[Performance] Application.InitializeMenu                                  :        1 samples, Peak.  34.7 ms (1.0x), Avg.  34.7 ms, Total. 34.67 ms (0.2%)
+[Performance] UpdateAllMenus                                              :        1 samples, Peak.  33.2 ms (1.0x), Avg.  33.2 ms, Total. 33.15 ms (0.2%)
+[Performance] Application.editorInitializingProject                       :        1 samples, Peak.  18.0 us (1.0x), Avg.  18.0 us, Total. 18.00 us (0.0%)
+[Performance] GUIView.RepaintAll.PlayerLoopController                     :        2 samples, Peak.  1.10 us (1.2x), Avg.   950 ns, Total. 1.900 us (0.0%)
+[Performance] Application.InvokeFinishedLoadingProject                    :        1 samples, Peak.   176 ms (1.0x), Avg.   176 ms, Total. 176.4 ms (0.9%)
+[Performance] ProcessService.OnProjectLoaded                              :        1 samples, Peak.  33.9 us (1.0x), Avg.  33.9 us, Total. 33.90 us (0.0%)
+[Performance] Application.Shutdown.SaveSceneManagerSetup                  :        1 samples, Peak.   225 us (1.0x), Avg.   225 us, Total. 224.6 us (0.0%)
+Releasing render texture that is set to be RenderTexture.active!
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+NativeProbe:Run () (at Assets/Editor/NativeProbe.cs:431)
+
+[Assets/Editor/NativeProbe.cs line 431]
+
+[Licensing::IpcConnector] License Notification channel disconnected successfully.
+[Licensing::IpcConnector] License Client channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server::Kill -- Server was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1796438973366,"processId":35140,"allocatedMemory":429458,"memoryLabels":[{"Default":884},{"Permanent":384},{"NewDelete":95359},{"Thread":95},{"Manager":2656},{"VertexData":960},{"Texture":152},{"GfxDevice":197528},{"Physics":1},{"Serialization":456},{"String":22387},{"DynamicArray":28217},{"HashMap":12851},{"Utility":400},{"Curl":1440},{"PoolAlloc":176},{"GI":336},{"VR":1888},{"Subsystems":160},{"EditorGui":56},{"EditorUtility":26160},{"AssetDatabase":7477},{"RestService":312},{"UnityConnect":28344},{"Collab":779}]}
+debugger-agent: Unable to listen on 4912

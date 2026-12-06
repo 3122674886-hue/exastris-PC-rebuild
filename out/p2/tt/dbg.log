@@ -1,0 +1,11 @@
+object -9221987007357744017 len 352
+Traceback (most recent call last):
+  File "D:\harnessworking\exastris\work\tt_dbg_verify.py", line 125, in <module>
+    main()
+  File "D:\harnessworking\exastris\work\tt_dbg_verify.py", line 102, in main
+    pt = tree_walk(TT[cls]['fields'], blob, 32, tout)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\harnessworking\exastris\work\tt_dbg_verify.py", line 32, in tree_walk
+    n, = struct.unpack_from('<i', blob, p)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+struct.error: unpack_from requires a buffer of at least 3969019772 bytes for unpacking 4 bytes at offset 3969019768 (actual buffer size is 352)

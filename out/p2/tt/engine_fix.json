@@ -1,0 +1,396 @@
+{
+ "20": [
+  {
+   "m_Level": 0,
+   "m_Type": "Camera",
+   "m_Name": "Base",
+   "m_MetaFlag": 32768
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "PPtr<GameObject>",
+   "m_Name": "m_GameObject",
+   "m_MetaFlag": 65
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "int",
+   "m_Name": "m_FileID",
+   "m_MetaFlag": 65
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "SInt64",
+   "m_Name": "m_PathID",
+   "m_MetaFlag": 65
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "UInt8",
+   "m_Name": "m_Enabled",
+   "m_MetaFlag": 16641
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "unsigned int",
+   "m_Name": "m_ClearFlags",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "ColorRGBA",
+   "m_Name": "m_BackGroundColor",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "r",
+   "m_MetaFlag": 2097153
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "g",
+   "m_MetaFlag": 2097153
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "b",
+   "m_MetaFlag": 2097153
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "a",
+   "m_MetaFlag": 2097153
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_projectionMatrixMode",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_GateFitMode",
+   "m_MetaFlag": 16384
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "Vector2f",
+   "m_Name": "m_SensorSize",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "x",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "y",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "Vector2f",
+   "m_Name": "m_LensShift",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "x",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "y",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "m_FocalLength",
+   "m_MetaFlag": 8388608
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "Rectf",
+   "m_Name": "m_NormalizedViewPortRect",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "x",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "y",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "width",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "height",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "near clip plane",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "far clip plane",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "field of view",
+   "m_MetaFlag": 8388608
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "orthographic",
+   "m_MetaFlag": 16384
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "orthographic size",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "m_Depth",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_UnityPyPad",
+   "m_MetaFlag": 16384
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "BitField",
+   "m_Name": "m_CullingMask",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "unsigned int",
+   "m_Name": "m_Bits",
+   "m_MetaFlag": 4194305
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_RenderingPath",
+   "m_MetaFlag": 8388608
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "PPtr<RenderTexture>",
+   "m_Name": "m_TargetTexture",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "int",
+   "m_Name": "m_FileID",
+   "m_MetaFlag": 8388609
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "SInt64",
+   "m_Name": "m_PathID",
+   "m_MetaFlag": 8388609
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_TargetDisplay",
+   "m_MetaFlag": 8388608
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_TargetEye",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_HDR",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_AllowMSAA",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_AllowDynamicResolution",
+   "m_MetaFlag": 8388608
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_ForceIntoRT",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_OcclusionCulling",
+   "m_MetaFlag": 16384
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "m_StereoConvergence",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "float",
+   "m_Name": "m_StereoSeparation",
+   "m_MetaFlag": 0
+  }
+ ],
+ "65": [
+  {
+   "m_Level": 0,
+   "m_Type": "BoxCollider",
+   "m_Name": "Base",
+   "m_MetaFlag": 32768
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "PPtr<GameObject>",
+   "m_Name": "m_GameObject",
+   "m_MetaFlag": 65
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "int",
+   "m_Name": "m_FileID",
+   "m_MetaFlag": 65
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "SInt64",
+   "m_Name": "m_PathID",
+   "m_MetaFlag": 65
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "PPtr<PhysicMaterial>",
+   "m_Name": "m_Material",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "int",
+   "m_Name": "m_FileID",
+   "m_MetaFlag": 8388609
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "SInt64",
+   "m_Name": "m_PathID",
+   "m_MetaFlag": 8388609
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "int",
+   "m_Name": "m_UnityPyPad",
+   "m_MetaFlag": 16384
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_IsTrigger",
+   "m_MetaFlag": 0
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "bool",
+   "m_Name": "m_Enabled",
+   "m_MetaFlag": 16641
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "Vector3f",
+   "m_Name": "m_Size",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "x",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "y",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "z",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 1,
+   "m_Type": "Vector3f",
+   "m_Name": "m_Center",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "x",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "y",
+   "m_MetaFlag": 2097152
+  },
+  {
+   "m_Level": 2,
+   "m_Type": "float",
+   "m_Name": "z",
+   "m_MetaFlag": 2097152
+  }
+ ]
+}

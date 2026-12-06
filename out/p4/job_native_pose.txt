@@ -1,0 +1,2 @@
+# same camera pose as the native probe (round 8 comparison)
+-1240,-30,-30|-1075,-66,75|55|D:\Desktop\ExAstris\out\p4\main_scene.png

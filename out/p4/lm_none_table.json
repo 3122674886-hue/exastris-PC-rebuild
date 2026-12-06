@@ -1,0 +1,18 @@
+{
+ "light|lamp plane: no albedo, white _MainTex is its emissive stand-in; a bake tone only darkens it": [
+  "MS_C01_RS_Station_Door_001_01_02",
+  "MS_C01_RS_Station_Door_001_01_02"
+ ],
+ "plain|no baked instance for this material/kind (need >= 5) (DefaultMaterial=0)": [
+  "P_C01_RS_Station_Room_E_Wall_007_Light"
+ ],
+ "water|ExAstris/Water alpha:fade surface shader consumes no lightmap": [
+  "P_C01_RS_Station_Crane_Water_001"
+ ],
+ "plain|no baked instance for this material/kind (need >= 5) (M_Smoke350_00_50=0)": [
+  "Plane"
+ ],
+ "cloud|ExAstris/Cloud is an unlit pass, consumes no lightmap": [
+  "P_C01_Clouds_001_01"
+ ]
+}

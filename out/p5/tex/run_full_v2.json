@@ -1,0 +1,129 @@
+{
+ "jobs": 8,
+ "wave": 3,
+ "files": 13196,
+ "shards": [
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s0",
+   "ok": 1650,
+   "failed": 0,
+   "totalMs": 488755,
+   "copyMs": 3184,
+   "importMs": 64,
+   "settingsMs": 485507
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s1",
+   "ok": 1650,
+   "failed": 0,
+   "totalMs": 627683,
+   "copyMs": 8397,
+   "importMs": 63,
+   "settingsMs": 619222
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s2",
+   "ok": 1650,
+   "failed": 0,
+   "totalMs": 622861,
+   "copyMs": 8399,
+   "importMs": 60,
+   "settingsMs": 614401
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s3",
+   "ok": 1650,
+   "failed": 0,
+   "totalMs": 611291,
+   "copyMs": 8387,
+   "importMs": 86,
+   "settingsMs": 602818
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s4",
+   "ok": 1649,
+   "failed": 0,
+   "totalMs": 605190,
+   "copyMs": 8377,
+   "importMs": 89,
+   "settingsMs": 596723
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s5",
+   "ok": 1649,
+   "failed": 0,
+   "totalMs": 600106,
+   "copyMs": 9201,
+   "importMs": 62,
+   "settingsMs": 590842
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s6",
+   "ok": 1649,
+   "failed": 0,
+   "totalMs": 613657,
+   "copyMs": 9173,
+   "importMs": 57,
+   "settingsMs": 604426
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s7",
+   "ok": 1649,
+   "failed": 0,
+   "totalMs": 397688,
+   "copyMs": 2226,
+   "importMs": 66,
+   "settingsMs": 395395
+  }
+ ],
+ "ok": 13196,
+ "failed": 0,
+ "totalMs": 4567231,
+ "runs": [
+  {
+   "i": 1,
+   "exit": 0,
+   "bytes": 276822,
+   "peak": 1728
+  },
+  {
+   "i": 2,
+   "exit": 0,
+   "bytes": 277005,
+   "peak": 1751
+  },
+  {
+   "i": 4,
+   "exit": 0,
+   "bytes": 277398,
+   "peak": 1657
+  },
+  {
+   "i": 3,
+   "exit": 0,
+   "bytes": 276937,
+   "peak": 1700
+  },
+  {
+   "i": 5,
+   "exit": 0,
+   "bytes": 277030,
+   "peak": 1673
+  },
+  {
+   "i": 6,
+   "exit": 0,
+   "bytes": 277020,
+   "peak": 1726
+  },
+  {
+   "i": 7,
+   "exit": 0,
+   "bytes": 276926,
+   "peak": 1717
+  }
+ ],
+ "wallSeconds": 2342.6,
+ "perTextureSeconds": 0.346,
+ "wallPerTextureSeconds": 0.178
+}

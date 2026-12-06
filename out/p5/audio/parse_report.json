@@ -1,0 +1,79 @@
+{
+  "apk": "D:\\harnessworking\\exastris\\raw\\base.apk",
+  "banks": 209,
+  "bank_languages": {
+    "SFX": 113,
+    "Chinese": 48,
+    "Japanese": 48
+  },
+  "bank_version": {
+    "140": 209
+  },
+  "banks_failed": [],
+  "objects": {
+    "Settings": 50,
+    "Sound": 4089,
+    "Action": 3106,
+    "Event": 2521,
+    "Random/Sequence": 2066,
+    "Switch": 118,
+    "Actor-Mixer": 860,
+    "AudioBus": 55,
+    "Blend": 233,
+    "MusicSegment": 208,
+    "MusicTrack": 331,
+    "MusicSwitch": 8,
+    "MusicPlaylist": 143,
+    "Attenuation": 143,
+    "MotionBus": 14,
+    "MotionFX": 183,
+    "Effect": 21,
+    "Envelope": 2
+  },
+  "objects_total": 14151,
+  "events_total": 2521,
+  "actions_play": 2032,
+  "actions_stop": 741,
+  "sound_plugin_census": {
+    "pcm/vorbis": 3884,
+    "silence": 40,
+    "external-source": 165
+  },
+  "source_kinds_reached_by_events": {
+    "Sound": 4622,
+    "Silence": 40,
+    "ExternalSource": 187,
+    "MusicTrack": 352
+  },
+  "events_with_external_source": 38,
+  "events_mapped": 1637,
+  "events_unmapped": 884,
+  "event_media_links": 4029,
+  "media_referenced": 3392,
+  "media_referenced_with_ogg": 3390,
+  "media_referenced_missing": 2,
+  "media_referenced_embedded": 2883,
+  "media_all": 3392,
+  "media_all_with_ogg": 3390,
+  "event_coverage_with_ogg": 1.0,
+  "unresolved_targets": 7,
+  "unresolved_target_examples": [
+    "0x0fd42ea2",
+    "0x24d0807d",
+    "0x314c45b9",
+    "0x38cbed18",
+    "0x1de1f865"
+  ],
+  "parent_consistency": {
+    "container_edges": 3334,
+    "parent_matches": 3333,
+    "rate": 0.9997,
+    "note": "Sound/Track 的 parent 偏移不稳定，不参与判定；容器边一致率是子列表扫描正确性的独立证据"
+  },
+  "verify_soundbanksinfo": {
+    "events_with_streamed_media": 183,
+    "subset_covered": 183,
+    "missing": [],
+    "note": "JSON 只列 streaming 媒体；bank 内嵌媒体不会出现在这里，故用子集判定"
+  }
+}

@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "D:\harnessworking\exastris\work\tt_inject2.py", line 133, in <module>
+    main()
+  File "D:\harnessworking\exastris\work\tt_inject2.py", line 96, in main
+    version = sf.unity_version
+              ^^^^^^^^^^^^^^^^
+AttributeError: 'EndianBinaryReader_Memoryview' object has no attribute 'unity_version'

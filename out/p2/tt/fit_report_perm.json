@@ -1,0 +1,7392 @@
+{
+ "BakeryDirectLight": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 0,
+  "exact": 2,
+  "instances": 2,
+  "sampled": 2,
+  "reordered": true,
+  "order": [
+   "color",
+   "intensity",
+   "indirectIntensity",
+   "shadowSpread",
+   "samples",
+   "bitmask",
+   "bakeToIndirect",
+   "shadowmask",
+   "cloudShadow",
+   "shadowmaskDenoise",
+   "cloudShadowTilingX",
+   "cloudShadowTilingY",
+   "cloudShadowOffsetX",
+   "cloudShadowOffsetY",
+   "UID",
+   "lightsChanged"
+  ],
+  "fields": [
+   "color",
+   "intensity",
+   "indirectIntensity",
+   "shadowSpread",
+   "samples",
+   "bitmask",
+   "bakeToIndirect",
+   "shadowmask",
+   "cloudShadow",
+   "shadowmaskDenoise",
+   "cloudShadowTilingX",
+   "cloudShadowTilingY",
+   "cloudShadowOffsetX",
+   "cloudShadowOffsetY",
+   "UID",
+   "lightsChanged"
+  ],
+  "tree": [
+   {
+    "name": "color",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Color",
+    "fields": [
+     {
+      "name": "r",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "g",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "b",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "a",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "intensity",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "indirectIntensity",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "shadowSpread",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "samples",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "bitmask",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "bakeToIndirect",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "shadowmask",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "cloudShadow",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Texture2D"
+   },
+   {
+    "name": "shadowmaskDenoise",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "cloudShadowTilingX",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "cloudShadowTilingY",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "cloudShadowOffsetX",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "cloudShadowOffsetY",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "UID",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "lightsChanged",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   }
+  ]
+ },
+ "BakerySkyLight": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 0,
+  "exact": 2,
+  "instances": 2,
+  "sampled": 2,
+  "reordered": true,
+  "order": [
+   "color",
+   "intensity",
+   "indirectIntensity",
+   "texName",
+   "samples",
+   "hemispherical",
+   "bitmask",
+   "bakeToIndirect",
+   "tangentSH",
+   "cubemap",
+   "correctRotation",
+   "UID",
+   "lightsChanged"
+  ],
+  "fields": [
+   "color",
+   "intensity",
+   "indirectIntensity",
+   "texName",
+   "samples",
+   "hemispherical",
+   "bitmask",
+   "bakeToIndirect",
+   "tangentSH",
+   "cubemap",
+   "correctRotation",
+   "UID",
+   "lightsChanged"
+  ],
+  "tree": [
+   {
+    "name": "color",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Color",
+    "fields": [
+     {
+      "name": "r",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "g",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "b",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "a",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "intensity",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "indirectIntensity",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "texName",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "samples",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "hemispherical",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "bitmask",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "bakeToIndirect",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "tangentSH",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "cubemap",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Cubemap"
+   },
+   {
+    "name": "correctRotation",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "UID",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "lightsChanged",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   }
+  ]
+ },
+ "GameLogic.POIChunkRoot": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 0,
+  "exact": 5,
+  "instances": 5,
+  "sampled": 9,
+  "reordered": true,
+  "order": [
+   "m_streamingPath",
+   "m_streamingOrientedBounds",
+   "m_hlodDistance",
+   "m_subEnvironmentCachedTime",
+   "m_hlodUnloadOrientedBoundsList",
+   "m_poiSubEnvironments"
+  ],
+  "fields": [
+   "m_streamingPath",
+   "m_streamingOrientedBounds",
+   "m_hlodDistance",
+   "m_subEnvironmentCachedTime",
+   "m_hlodUnloadOrientedBoundsList",
+   "m_poiSubEnvironments"
+  ],
+  "tree": [
+   {
+    "name": "m_streamingPath",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "m_streamingOrientedBounds",
+    "kind": "struct",
+    "size": 28,
+    "align": 4,
+    "type": "UnityEngine.OrientedBounds",
+    "fields": [
+     {
+      "name": "m_AABB",
+      "kind": "struct",
+      "size": 24,
+      "align": 4,
+      "type": "UnityEngine.Bounds",
+      "fields": [
+       {
+        "name": "m_Center",
+        "kind": "struct",
+        "size": 12,
+        "align": 4,
+        "type": "UnityEngine.Vector3",
+        "fields": [
+         {
+          "name": "x",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         },
+         {
+          "name": "y",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         },
+         {
+          "name": "z",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         }
+        ]
+       },
+       {
+        "name": "m_Extent",
+        "kind": "struct",
+        "size": 12,
+        "align": 4,
+        "type": "UnityEngine.Vector3",
+        "fields": [
+         {
+          "name": "x",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         },
+         {
+          "name": "y",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         },
+         {
+          "name": "z",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "name": "m_EulerY",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "m_hlodDistance",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "m_subEnvironmentCachedTime",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "m_hlodUnloadOrientedBoundsList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 28,
+     "align": 4,
+     "type": "UnityEngine.OrientedBounds",
+     "fields": [
+      {
+       "name": "m_AABB",
+       "kind": "struct",
+       "size": 24,
+       "align": 4,
+       "type": "UnityEngine.Bounds",
+       "fields": [
+        {
+         "name": "m_Center",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "UnityEngine.Vector3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        },
+        {
+         "name": "m_Extent",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "UnityEngine.Vector3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "m_EulerY",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "m_poiSubEnvironments",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 132,
+     "align": 4,
+     "type": "POISubEnvironment",
+     "fields": [
+      {
+       "name": "m_subEnvGameObject",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "UnityEngine.GameObject"
+      },
+      {
+       "name": "m_hlodVolumeManager",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "HG.Elrond.LevelStreaming.HLODVolumeManager"
+      },
+      {
+       "name": "subEnvPrefab",
+       "kind": "struct",
+       "size": 4,
+       "align": 4,
+       "type": "GameBase.Struct.PrefabPathSoftLink",
+       "fields": [
+        {
+         "name": "pathLink",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        }
+       ]
+      },
+      {
+       "name": "subEnvLoadOrientBounds",
+       "kind": "struct",
+       "size": 28,
+       "align": 4,
+       "type": "UnityEngine.OrientedBounds",
+       "fields": [
+        {
+         "name": "m_AABB",
+         "kind": "struct",
+         "size": 24,
+         "align": 4,
+         "type": "UnityEngine.Bounds",
+         "fields": [
+          {
+           "name": "m_Center",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          },
+          {
+           "name": "m_Extent",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "m_EulerY",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "m_subEnvHLodGameObject",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "UnityEngine.GameObject"
+      },
+      {
+       "name": "subEnvHLodPrefab",
+       "kind": "struct",
+       "size": 4,
+       "align": 4,
+       "type": "GameBase.Struct.PrefabPathSoftLink",
+       "fields": [
+        {
+         "name": "pathLink",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        }
+       ]
+      },
+      {
+       "name": "isUnloadBoundsValid",
+       "kind": "prim",
+       "size": 1,
+       "align": 1,
+       "type": "bool"
+      },
+      {
+       "name": "subEnvUnloadOrientBounds",
+       "kind": "struct",
+       "size": 28,
+       "align": 4,
+       "type": "UnityEngine.OrientedBounds",
+       "fields": [
+        {
+         "name": "m_AABB",
+         "kind": "struct",
+         "size": 24,
+         "align": 4,
+         "type": "UnityEngine.Bounds",
+         "fields": [
+          {
+           "name": "m_Center",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          },
+          {
+           "name": "m_Extent",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "m_EulerY",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "isActiveDefault",
+       "kind": "prim",
+       "size": 1,
+       "align": 1,
+       "type": "bool"
+      },
+      {
+       "name": "isVisible",
+       "kind": "prim",
+       "size": 1,
+       "align": 1,
+       "type": "bool"
+      },
+      {
+       "name": "isHLODVisible",
+       "kind": "prim",
+       "size": 1,
+       "align": 1,
+       "type": "bool"
+      },
+      {
+       "name": "lightmapsStorage",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "ftLightmapsStorage"
+      },
+      {
+       "name": "m_initLightmapsStorage",
+       "kind": "prim",
+       "size": 1,
+       "align": 1,
+       "type": "bool"
+      },
+      {
+       "name": "m_lightProbesAdded",
+       "kind": "prim",
+       "size": 1,
+       "align": 1,
+       "type": "bool"
+      },
+      {
+       "name": "m_subEnvSwitchTime",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "m_subEnvHLODSwitchTime",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "HG.Elrond.LevelStreaming.PVSAsset": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 0,
+  "exact": 1,
+  "instances": 1,
+  "sampled": 7,
+  "reordered": true,
+  "order": [
+   "hlodStartIndex",
+   "pvsData",
+   "hlodCount",
+   "subEnvCount"
+  ],
+  "fields": [
+   "hlodStartIndex",
+   "pvsData",
+   "hlodCount",
+   "subEnvCount"
+  ],
+  "tree": [
+   {
+    "name": "hlodStartIndex",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "pvsData",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 64,
+     "align": 4,
+     "type": "HG.Elrond.LevelStreaming.PVSData",
+     "fields": [
+      {
+       "name": "visibilityData",
+       "kind": "array",
+       "size": 4,
+       "align": 4,
+       "elem": {
+        "name": "",
+        "kind": "struct",
+        "size": 32,
+        "align": 4,
+        "type": "HG.Elrond.LevelStreaming.VisibilityData",
+        "fields": [
+         {
+          "name": "bounds",
+          "kind": "struct",
+          "size": 24,
+          "align": 4,
+          "type": "UnityEngine.Bounds",
+          "fields": [
+           {
+            "name": "m_Center",
+            "kind": "struct",
+            "size": 12,
+            "align": 4,
+            "type": "UnityEngine.Vector3",
+            "fields": [
+             {
+              "name": "x",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "y",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "z",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             }
+            ]
+           },
+           {
+            "name": "m_Extent",
+            "kind": "struct",
+            "size": 12,
+            "align": 4,
+            "type": "UnityEngine.Vector3",
+            "fields": [
+             {
+              "name": "x",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "y",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "z",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "HLODVis",
+          "kind": "array",
+          "size": 4,
+          "align": 4,
+          "elem": {
+           "name": "",
+           "kind": "prim",
+           "size": 1,
+           "align": 1,
+           "type": "byte"
+          }
+         },
+         {
+          "name": "subEnvVis",
+          "kind": "array",
+          "size": 4,
+          "align": 4,
+          "elem": {
+           "name": "",
+           "kind": "prim",
+           "size": 1,
+           "align": 1,
+           "type": "byte"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "name": "cellWidth",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "treeDepth",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "quadTree",
+       "kind": "struct",
+       "size": 52,
+       "align": 4,
+       "type": "HG.Elrond.LevelStreaming.PVSQuadTree",
+       "fields": [
+        {
+         "name": "bounds",
+         "kind": "struct",
+         "size": 24,
+         "align": 4,
+         "type": "UnityEngine.Bounds",
+         "fields": [
+          {
+           "name": "m_Center",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          },
+          {
+           "name": "m_Extent",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "children",
+         "kind": "polyarray",
+         "size": 4,
+         "align": 4,
+         "type": "HG.Elrond.LevelStreaming.PVSQuadTree",
+         "elem": {
+          "name": "",
+          "kind": "struct",
+          "size": 0,
+          "align": 4,
+          "type": "HG.Elrond.LevelStreaming.PVSQuadTree"
+         }
+        },
+        {
+         "name": "left",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "up",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "width",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "height",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "totalWidth",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "visibilityDataList",
+         "kind": "array",
+         "size": 4,
+         "align": 4,
+         "elem": {
+          "name": "",
+          "kind": "struct",
+          "size": 32,
+          "align": 4,
+          "type": "HG.Elrond.LevelStreaming.VisibilityData",
+          "fields": [
+           {
+            "name": "bounds",
+            "kind": "struct",
+            "size": 24,
+            "align": 4,
+            "type": "UnityEngine.Bounds",
+            "fields": [
+             {
+              "name": "m_Center",
+              "kind": "struct",
+              "size": 12,
+              "align": 4,
+              "type": "UnityEngine.Vector3",
+              "fields": [
+               {
+                "name": "x",
+                "kind": "prim",
+                "size": 4,
+                "align": 4,
+                "type": "float"
+               },
+               {
+                "name": "y",
+                "kind": "prim",
+                "size": 4,
+                "align": 4,
+                "type": "float"
+               },
+               {
+                "name": "z",
+                "kind": "prim",
+                "size": 4,
+                "align": 4,
+                "type": "float"
+               }
+              ]
+             },
+             {
+              "name": "m_Extent",
+              "kind": "struct",
+              "size": 12,
+              "align": 4,
+              "type": "UnityEngine.Vector3",
+              "fields": [
+               {
+                "name": "x",
+                "kind": "prim",
+                "size": 4,
+                "align": 4,
+                "type": "float"
+               },
+               {
+                "name": "y",
+                "kind": "prim",
+                "size": 4,
+                "align": 4,
+                "type": "float"
+               },
+               {
+                "name": "z",
+                "kind": "prim",
+                "size": 4,
+                "align": 4,
+                "type": "float"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "name": "HLODVis",
+            "kind": "array",
+            "size": 4,
+            "align": 4,
+            "elem": {
+             "name": "",
+             "kind": "prim",
+             "size": 1,
+             "align": 1,
+             "type": "byte"
+            }
+           },
+           {
+            "name": "subEnvVis",
+            "kind": "array",
+            "size": 4,
+            "align": 4,
+            "elem": {
+             "name": "",
+             "kind": "prim",
+             "size": 1,
+             "align": 1,
+             "type": "byte"
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "hlodCount",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "subEnvCount",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   }
+  ]
+ },
+ "HGPoiLoad": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 0,
+  "exact": 4,
+  "instances": 4,
+  "sampled": 4,
+  "reordered": true,
+  "order": [
+   "skyboxMat",
+   "pois"
+  ],
+  "fields": [
+   "skyboxMat",
+   "pois"
+  ],
+  "tree": [
+   {
+    "name": "skyboxMat",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Material"
+   },
+   {
+    "name": "pois",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 48,
+     "align": 4,
+     "type": "HGPoi",
+     "fields": [
+      {
+       "name": "path",
+       "kind": "string",
+       "size": 4,
+       "align": 4
+      },
+      {
+       "name": "pathHlod",
+       "kind": "string",
+       "size": 4,
+       "align": 4
+      },
+      {
+       "name": "chunkHlodDistance",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "hlodDistance",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "orientedBounds",
+       "kind": "struct",
+       "size": 28,
+       "align": 4,
+       "type": "UnityEngine.OrientedBounds",
+       "fields": [
+        {
+         "name": "m_AABB",
+         "kind": "struct",
+         "size": 24,
+         "align": 4,
+         "type": "UnityEngine.Bounds",
+         "fields": [
+          {
+           "name": "m_Center",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          },
+          {
+           "name": "m_Extent",
+           "kind": "struct",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Vector3",
+           "fields": [
+            {
+             "name": "x",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "y",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            },
+            {
+             "name": "z",
+             "kind": "prim",
+             "size": 4,
+             "align": 4,
+             "type": "float"
+            }
+           ]
+          }
+         ]
+        },
+        {
+         "name": "m_EulerY",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "hlodUnloadOrientedBoundsList",
+       "kind": "array",
+       "size": 4,
+       "align": 4,
+       "elem": {
+        "name": "",
+        "kind": "struct",
+        "size": 28,
+        "align": 4,
+        "type": "UnityEngine.OrientedBounds",
+        "fields": [
+         {
+          "name": "m_AABB",
+          "kind": "struct",
+          "size": 24,
+          "align": 4,
+          "type": "UnityEngine.Bounds",
+          "fields": [
+           {
+            "name": "m_Center",
+            "kind": "struct",
+            "size": 12,
+            "align": 4,
+            "type": "UnityEngine.Vector3",
+            "fields": [
+             {
+              "name": "x",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "y",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "z",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             }
+            ]
+           },
+           {
+            "name": "m_Extent",
+            "kind": "struct",
+            "size": 12,
+            "align": 4,
+            "type": "UnityEngine.Vector3",
+            "fields": [
+             {
+              "name": "x",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "y",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             },
+             {
+              "name": "z",
+              "kind": "prim",
+              "size": 4,
+              "align": 4,
+              "type": "float"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "name": "m_EulerY",
+          "kind": "prim",
+          "size": 4,
+          "align": 4,
+          "type": "float"
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "MagicaCloth.ClothData": {
+  "status": "poor",
+  "hard": 4,
+  "soft": 0,
+  "exact": 0,
+  "instances": 1,
+  "sampled": 9,
+  "reordered": true,
+  "order": [
+   "dataHash",
+   "dataVersion",
+   "DATA_VERSION",
+   "VertexFlag_End",
+   "VertexFlag_TriangleRotation",
+   "triangleBendAlgorithm",
+   "restoreRotationAlgorithm",
+   "clampRotationAlgorithm",
+   "useVertexList",
+   "selectionData",
+   "maxLevel",
+   "triangleBendWriteBufferCount",
+   "vertexFlagLevelList",
+   "vertexDepthList",
+   "rootList",
+   "parentList",
+   "structDistanceDataList",
+   "structDistanceReferenceList",
+   "bendDistanceDataList",
+   "bendDistanceReferenceList",
+   "nearDistanceDataList",
+   "nearDistanceReferenceList",
+   "rootDistanceDataList",
+   "rootDistanceReferenceList",
+   "clampDistance2DataList",
+   "clampDistance2RootInfoList",
+   "restoreRotationDataList",
+   "restoreRotationReferenceList",
+   "clampRotationDataList",
+   "clampRotationRootInfoList",
+   "compositeRotationDataList",
+   "compositeRotationRootInfoList",
+   "twistDataList",
+   "twistReferenceList",
+   "adjustRotationDataList",
+   "triangleBendDataList",
+   "triangleBendReferenceList",
+   "volumeDataList",
+   "volumeReferenceList",
+   "volumeWriteBufferCount",
+   "lineRotationDataList",
+   "lineRotationRootInfoList",
+   "triangleRotationDataList",
+   "triangleRotationIndexList",
+   "edgeCollisionDataList",
+   "edgeCollisionReferenceList",
+   "edgeCollisionWriteBufferCount",
+   "penetrationDataList",
+   "penetrationReferenceList",
+   "penetrationDirectionDataList",
+   "penetrationMode",
+   "baseSkinningDataList",
+   "baseSkinningBindPoseList",
+   "initScale"
+  ],
+  "fields": [
+   "dataHash",
+   "dataVersion",
+   "DATA_VERSION",
+   "VertexFlag_End",
+   "VertexFlag_TriangleRotation",
+   "triangleBendAlgorithm",
+   "restoreRotationAlgorithm",
+   "clampRotationAlgorithm",
+   "useVertexList",
+   "selectionData",
+   "maxLevel",
+   "triangleBendWriteBufferCount",
+   "vertexFlagLevelList",
+   "vertexDepthList",
+   "rootList",
+   "parentList",
+   "structDistanceDataList",
+   "structDistanceReferenceList",
+   "bendDistanceDataList",
+   "bendDistanceReferenceList",
+   "nearDistanceDataList",
+   "nearDistanceReferenceList",
+   "rootDistanceDataList",
+   "rootDistanceReferenceList",
+   "clampDistance2DataList",
+   "clampDistance2RootInfoList",
+   "restoreRotationDataList",
+   "restoreRotationReferenceList",
+   "clampRotationDataList",
+   "clampRotationRootInfoList",
+   "compositeRotationDataList",
+   "compositeRotationRootInfoList",
+   "twistDataList",
+   "twistReferenceList",
+   "adjustRotationDataList",
+   "triangleBendDataList",
+   "triangleBendReferenceList",
+   "volumeDataList",
+   "volumeReferenceList",
+   "volumeWriteBufferCount",
+   "lineRotationDataList",
+   "lineRotationRootInfoList",
+   "triangleRotationDataList",
+   "triangleRotationIndexList",
+   "edgeCollisionDataList",
+   "edgeCollisionReferenceList",
+   "edgeCollisionWriteBufferCount",
+   "penetrationDataList",
+   "penetrationReferenceList",
+   "penetrationDirectionDataList",
+   "penetrationMode",
+   "baseSkinningDataList",
+   "baseSkinningBindPoseList",
+   "initScale"
+  ],
+  "tree": [
+   {
+    "name": "dataHash",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "dataVersion",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "DATA_VERSION",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "VertexFlag_End",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "uint"
+   },
+   {
+    "name": "VertexFlag_TriangleRotation",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "uint"
+   },
+   {
+    "name": "triangleBendAlgorithm",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "restoreRotationAlgorithm",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "clampRotationAlgorithm",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "useVertexList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "selectionData",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "maxLevel",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "uint"
+   },
+   {
+    "name": "triangleBendWriteBufferCount",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "vertexFlagLevelList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "uint"
+    }
+   },
+   {
+    "name": "vertexDepthList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "float"
+    }
+   },
+   {
+    "name": "rootList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "parentList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "structDistanceDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "RestoreDistanceData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "targetVertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "length",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "structDistanceReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "bendDistanceDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "RestoreDistanceData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "targetVertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "length",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "bendDistanceReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "nearDistanceDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "RestoreDistanceData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "targetVertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "length",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "nearDistanceReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "rootDistanceDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "ClampDistanceData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "targetVertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "length",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "rootDistanceReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "clampDistance2DataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 12,
+     "align": 4,
+     "type": "ClampDistance2Data",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "parentVertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "length",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "clampDistance2RootInfoList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 4,
+     "align": 2,
+     "type": "ClampDistance2RootInfo",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "dataLength",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      }
+     ]
+    }
+   },
+   {
+    "name": "restoreRotationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 16,
+     "align": 4,
+     "type": "RotationData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "targetVertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "restoreRotationReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "clampRotationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 36,
+     "align": 4,
+     "type": "ClampRotationData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "parentVertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "localRot",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.quaternion",
+       "fields": [
+        {
+         "name": "value",
+         "kind": "struct",
+         "size": 16,
+         "align": 4,
+         "type": "Unity.Mathematics.float4",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "w",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "clampRotationRootInfoList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 4,
+     "align": 2,
+     "type": "ClampRotationRootInfo",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "dataLength",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      }
+     ]
+    }
+   },
+   {
+    "name": "compositeRotationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 36,
+     "align": 4,
+     "type": "RotationData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "parentVertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "localRot",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.quaternion",
+       "fields": [
+        {
+         "name": "value",
+         "kind": "struct",
+         "size": 16,
+         "align": 4,
+         "type": "Unity.Mathematics.float4",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "w",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "compositeRotationRootInfoList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 4,
+     "align": 2,
+     "type": "RootInfo",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "dataLength",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      }
+     ]
+    }
+   },
+   {
+    "name": "twistDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 4,
+     "align": 2,
+     "type": "TwistData",
+     "fields": [
+      {
+       "name": "vertexIndex0",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "vertexIndex1",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      }
+     ]
+    }
+   },
+   {
+    "name": "twistReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "adjustRotationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 20,
+     "align": 4,
+     "type": "AdjustRotationData",
+     "fields": [
+      {
+       "name": "keyIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "targetIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "triangleBendDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 44,
+     "align": 4,
+     "type": "TriangleBendData",
+     "fields": [
+      {
+       "name": "vindex0",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "vindex1",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "vindex2",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "vindex3",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "restAngle",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "direction",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "depth",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "writeIndex0",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex1",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex2",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex3",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "triangleBendReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "volumeDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 76,
+     "align": 4,
+     "type": "VolumeData",
+     "fields": [
+      {
+       "name": "vindex0",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "vindex1",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "vindex2",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "vindex3",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "ivMat",
+       "kind": "struct",
+       "size": 36,
+       "align": 4,
+       "type": "Unity.Mathematics.float3x3",
+       "fields": [
+        {
+         "name": "c0",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "Unity.Mathematics.float3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        },
+        {
+         "name": "c1",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "Unity.Mathematics.float3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        },
+        {
+         "name": "c2",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "Unity.Mathematics.float3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "depth",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "direction",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex0",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex1",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex2",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex3",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "volumeReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "volumeWriteBufferCount",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "lineRotationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 40,
+     "align": 4,
+     "type": "LineRotationData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "childCount",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "childStartDataIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "localRot",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.quaternion",
+       "fields": [
+        {
+         "name": "value",
+         "kind": "struct",
+         "size": 16,
+         "align": 4,
+         "type": "Unity.Mathematics.float4",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "w",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "lineRotationRootInfoList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 4,
+     "align": 2,
+     "type": "LineRotationRootInfo",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "dataLength",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      }
+     ]
+    }
+   },
+   {
+    "name": "triangleRotationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 28,
+     "align": 4,
+     "type": "TriangleRotationData",
+     "fields": [
+      {
+       "name": "targetIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "triangleCount",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "triangleStartIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "localRot",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.quaternion",
+       "fields": [
+        {
+         "name": "value",
+         "kind": "struct",
+         "size": 16,
+         "align": 4,
+         "type": "Unity.Mathematics.float4",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "w",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "triangleRotationIndexList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "edgeCollisionDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 12,
+     "align": 4,
+     "type": "EdgeCollisionData",
+     "fields": [
+      {
+       "name": "vindex0",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "vindex1",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "ushort"
+      },
+      {
+       "name": "writeIndex0",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "writeIndex1",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "edgeCollisionReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "edgeCollisionWriteBufferCount",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "penetrationDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 32,
+     "align": 4,
+     "type": "PenetrationData",
+     "fields": [
+      {
+       "name": "vertexIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "short"
+      },
+      {
+       "name": "colliderIndex",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "short"
+      },
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "localDir",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "distance",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "penetrationReferenceList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 8,
+     "align": 4,
+     "type": "MagicaCloth.ReferenceDataIndex",
+     "fields": [
+      {
+       "name": "startIndex",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      },
+      {
+       "name": "count",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     ]
+    }
+   },
+   {
+    "name": "penetrationDirectionDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 12,
+     "align": 4,
+     "type": "Unity.Mathematics.float3",
+     "fields": [
+      {
+       "name": "x",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "y",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "z",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "penetrationMode",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "baseSkinningDataList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 70,
+     "align": 4,
+     "type": "BaseSkinningData",
+     "fields": [
+      {
+       "name": "localPos",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "localNor",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "localTan",
+       "kind": "struct",
+       "size": 12,
+       "align": 4,
+       "type": "Unity.Mathematics.float3",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "boneIndices",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.int4",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "w",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        }
+       ]
+      },
+      {
+       "name": "weights",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.float4",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "w",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "weightCount",
+       "kind": "prim",
+       "size": 2,
+       "align": 2,
+       "type": "short"
+      }
+     ]
+    }
+   },
+   {
+    "name": "baseSkinningBindPoseList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 64,
+     "align": 4,
+     "type": "Unity.Mathematics.float4x4",
+     "fields": [
+      {
+       "name": "c0",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.float4",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "w",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "c1",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.float4",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "w",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "c2",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.float4",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "w",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      },
+      {
+       "name": "c3",
+       "kind": "struct",
+       "size": 16,
+       "align": 4,
+       "type": "Unity.Mathematics.float4",
+       "fields": [
+        {
+         "name": "x",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "y",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "z",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "w",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "name": "initScale",
+    "kind": "struct",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Vector3",
+    "fields": [
+     {
+      "name": "x",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "y",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "z",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   }
+  ]
+ },
+ "StopMoveAction": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 1,
+  "exact": 1,
+  "instances": 1,
+  "sampled": 1,
+  "reordered": true,
+  "order": [
+   "finishMode",
+   "stopMyTeam",
+   "delayTime",
+   "stopEnemies",
+   "theGroup",
+   "withoutCloseupRole",
+   "withoutCloseupEnemy",
+   "onlyStopCloseupRole",
+   "onlyStopCloseupEnemy"
+  ],
+  "fields": [
+   "finishMode",
+   "stopMyTeam",
+   "delayTime",
+   "stopEnemies",
+   "theGroup",
+   "withoutCloseupRole",
+   "withoutCloseupEnemy",
+   "onlyStopCloseupRole",
+   "onlyStopCloseupEnemy"
+  ],
+  "tree": [
+   {
+    "name": "finishMode",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "stopMyTeam",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "delayTime",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "stopEnemies",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "theGroup",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "ActionsGroup"
+   },
+   {
+    "name": "withoutCloseupRole",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "withoutCloseupEnemy",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "onlyStopCloseupRole",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "onlyStopCloseupEnemy",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   }
+  ]
+ },
+ "UI.Panels.Handbook.DiaryExtraContent": {
+  "status": "poor",
+  "hard": 3,
+  "soft": 14,
+  "exact": 0,
+  "instances": 3,
+  "sampled": 5,
+  "reordered": true,
+  "order": [
+   "_entryUid",
+   "_jumpHandbookButton",
+   "_markButtonTemplate",
+   "_infoButtonTemplate",
+   "_markButtonContainer",
+   "_hasMarkButton",
+   "_infoButtonContainer",
+   "_hasDetailInfoButton",
+   "_markArray",
+   "_hasJumpHandbookButton",
+   "_infoArray"
+  ],
+  "fields": [
+   "_entryUid",
+   "_jumpHandbookButton",
+   "_markButtonTemplate",
+   "_infoButtonTemplate",
+   "_markButtonContainer",
+   "_hasMarkButton",
+   "_infoButtonContainer",
+   "_hasDetailInfoButton",
+   "_markArray",
+   "_hasJumpHandbookButton",
+   "_infoArray"
+  ],
+  "tree": [
+   {
+    "name": "_entryUid",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "uint"
+   },
+   {
+    "name": "_jumpHandbookButton",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.UI.Button"
+   },
+   {
+    "name": "_markButtonTemplate",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Transform"
+   },
+   {
+    "name": "_infoButtonTemplate",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Transform"
+   },
+   {
+    "name": "_markButtonContainer",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Transform"
+   },
+   {
+    "name": "_hasMarkButton",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "_infoButtonContainer",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Transform"
+   },
+   {
+    "name": "_hasDetailInfoButton",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "_markArray",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 28,
+     "align": 4,
+     "type": "PopUpInfoGroup",
+     "fields": [
+      {
+       "name": "buttonTransform",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "UnityEngine.Transform"
+      },
+      {
+       "name": "buttonComponent",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "UnityEngine.UI.Toggle"
+      },
+      {
+       "name": "messageTextArray",
+       "kind": "array",
+       "size": 4,
+       "align": 4,
+       "elem": {
+        "name": "",
+        "kind": "struct",
+        "size": 8,
+        "align": 4,
+        "type": "UI.Fragments.Handbook.PopInfoPack",
+        "fields": [
+         {
+          "name": "messageTitle",
+          "kind": "string",
+          "size": 4,
+          "align": 4
+         },
+         {
+          "name": "messageContent",
+          "kind": "string",
+          "size": 4,
+          "align": 4
+         }
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "name": "_hasJumpHandbookButton",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "_infoArray",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 28,
+     "align": 4,
+     "type": "PopUpInfoGroup",
+     "fields": [
+      {
+       "name": "buttonTransform",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "UnityEngine.Transform"
+      },
+      {
+       "name": "buttonComponent",
+       "kind": "pptr",
+       "size": 12,
+       "align": 4,
+       "type": "UnityEngine.UI.Toggle"
+      },
+      {
+       "name": "messageTextArray",
+       "kind": "array",
+       "size": 4,
+       "align": 4,
+       "elem": {
+        "name": "",
+        "kind": "struct",
+        "size": 8,
+        "align": 4,
+        "type": "UI.Fragments.Handbook.PopInfoPack",
+        "fields": [
+         {
+          "name": "messageTitle",
+          "kind": "string",
+          "size": 4,
+          "align": 4
+         },
+         {
+          "name": "messageContent",
+          "kind": "string",
+          "size": 4,
+          "align": 4
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "UIVfxControl": {
+  "status": "poor",
+  "hard": 2,
+  "soft": 6,
+  "exact": 0,
+  "instances": 2,
+  "sampled": 4,
+  "reordered": true,
+  "order": [
+   "leftCutoffPoint",
+   "rightCutoffPoint",
+   "timer",
+   "time",
+   "isPlaying",
+   "matToSet",
+   "maskUSpeed",
+   "useUVSpeed",
+   "useDissolveSpeed",
+   "maskVSpeed",
+   "img",
+   "uvSpeed",
+   "dissolveSpeed"
+  ],
+  "fields": [
+   "leftCutoffPoint",
+   "rightCutoffPoint",
+   "timer",
+   "time",
+   "isPlaying",
+   "matToSet",
+   "maskUSpeed",
+   "useUVSpeed",
+   "useDissolveSpeed",
+   "maskVSpeed",
+   "img",
+   "uvSpeed",
+   "dissolveSpeed"
+  ],
+  "tree": [
+   {
+    "name": "leftCutoffPoint",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "rightCutoffPoint",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "timer",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "time",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "isPlaying",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "matToSet",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Material"
+   },
+   {
+    "name": "maskUSpeed",
+    "kind": "struct",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.AnimationCurve",
+    "fields": [
+     {
+      "name": "m_Curve",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "Keyframe",
+       "kind": "struct",
+       "size": 32,
+       "align": 4,
+       "type": "UnityEngine.Keyframe",
+       "fields": [
+        {
+         "name": "time",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "value",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "inSlope",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "outSlope",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "tangentMode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "weightedMode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "inWeight",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "outWeight",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      }
+     },
+     {
+      "name": "m_PreInfinity",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "m_PostInfinity",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     }
+    ]
+   },
+   {
+    "name": "useUVSpeed",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "useDissolveSpeed",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "maskVSpeed",
+    "kind": "struct",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.AnimationCurve",
+    "fields": [
+     {
+      "name": "m_Curve",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "Keyframe",
+       "kind": "struct",
+       "size": 32,
+       "align": 4,
+       "type": "UnityEngine.Keyframe",
+       "fields": [
+        {
+         "name": "time",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "value",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "inSlope",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "outSlope",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "tangentMode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "weightedMode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "inWeight",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "outWeight",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      }
+     },
+     {
+      "name": "m_PreInfinity",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "m_PostInfinity",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     }
+    ]
+   },
+   {
+    "name": "img",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.UI.Image"
+   },
+   {
+    "name": "uvSpeed",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Vector4",
+    "fields": [
+     {
+      "name": "x",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "y",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "z",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "w",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "dissolveSpeed",
+    "kind": "struct",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.AnimationCurve",
+    "fields": [
+     {
+      "name": "m_Curve",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "Keyframe",
+       "kind": "struct",
+       "size": 32,
+       "align": 4,
+       "type": "UnityEngine.Keyframe",
+       "fields": [
+        {
+         "name": "time",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "value",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "inSlope",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "outSlope",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "tangentMode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "weightedMode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "inWeight",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        },
+        {
+         "name": "outWeight",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "float"
+        }
+       ]
+      }
+     },
+     {
+      "name": "m_PreInfinity",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "m_PostInfinity",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     }
+    ]
+   }
+  ]
+ },
+ "UnityEngine.Rendering.Universal.ColorAdjustments": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 7,
+  "exact": 1,
+  "instances": 1,
+  "sampled": 2,
+  "reordered": true,
+  "order": [
+   "postExposure",
+   "contrast",
+   "active",
+   "hueShift",
+   "<displayName>k__BackingField",
+   "saturation",
+   "colorFilter",
+   "m_AdvancedMode",
+   "ReverseColor"
+  ],
+  "fields": [
+   "postExposure",
+   "contrast",
+   "active",
+   "hueShift",
+   "<displayName>k__BackingField",
+   "saturation",
+   "colorFilter",
+   "m_AdvancedMode",
+   "ReverseColor"
+  ],
+  "tree": [
+   {
+    "name": "postExposure",
+    "kind": "struct",
+    "size": 5,
+    "align": 4,
+    "type": "UnityEngine.Rendering.FloatParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "name": "contrast",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Rendering.ClampedFloatParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "min",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "max",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "active",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "hueShift",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Rendering.ClampedFloatParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "min",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "max",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "<displayName>k__BackingField",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "saturation",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Rendering.ClampedFloatParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "min",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "max",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "colorFilter",
+    "kind": "struct",
+    "size": 8,
+    "align": 4,
+    "type": "UnityEngine.Rendering.ColorParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "hdr",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "showAlpha",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "showEyeDropper",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "name": "m_AdvancedMode",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "ReverseColor",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Rendering.ClampedFloatParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "min",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "max",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   }
+  ]
+ },
+ "UnityEngine.Rendering.Universal.ColorLookup": {
+  "status": "partial",
+  "hard": 0,
+  "soft": 4,
+  "exact": 1,
+  "instances": 1,
+  "sampled": 2,
+  "reordered": true,
+  "order": [
+   "active",
+   "<displayName>k__BackingField",
+   "m_AdvancedMode",
+   "texture",
+   "interpFactorHighestPrio",
+   "contribution",
+   "highestPrioTex",
+   "secondHighestPrioTex"
+  ],
+  "fields": [
+   "active",
+   "<displayName>k__BackingField",
+   "m_AdvancedMode",
+   "texture",
+   "interpFactorHighestPrio",
+   "contribution",
+   "highestPrioTex",
+   "secondHighestPrioTex"
+  ],
+  "tree": [
+   {
+    "name": "active",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "<displayName>k__BackingField",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "m_AdvancedMode",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "texture",
+    "kind": "struct",
+    "size": 5,
+    "align": 4,
+    "type": "UnityEngine.Rendering.TextureParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "name": "interpFactorHighestPrio",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   },
+   {
+    "name": "contribution",
+    "kind": "struct",
+    "size": 16,
+    "align": 4,
+    "type": "UnityEngine.Rendering.ClampedFloatParameter",
+    "fields": [
+     {
+      "name": "k_DebuggerDisplay",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_OverrideState",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "min",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "max",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "highestPrioTex",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Texture"
+   },
+   {
+    "name": "secondHighestPrioTex",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Texture"
+   }
+  ]
+ },
+ "UnityEngine.Timeline.ControlPlayableAsset": {
+  "status": "poor",
+  "hard": 2,
+  "soft": 3,
+  "exact": 2,
+  "instances": 3,
+  "sampled": 5,
+  "reordered": true,
+  "order": [
+   "k_MaxRandInt",
+   "prefabGameObject",
+   "k_EmptyDirectorsList",
+   "k_EmptyParticlesList",
+   "updateParticle",
+   "particleRandomSeed",
+   "updateDirector",
+   "updateITimeControl",
+   "searchHierarchy",
+   "active",
+   "crossLinkAge",
+   "postPlayback",
+   "m_ControlDirectorAsset",
+   "m_SupportLoop",
+   "<controllingDirectors>k__BackingField",
+   "<controllingParticles>k__BackingField",
+   "m_Duration"
+  ],
+  "fields": [
+   "k_MaxRandInt",
+   "prefabGameObject",
+   "k_EmptyDirectorsList",
+   "k_EmptyParticlesList",
+   "updateParticle",
+   "particleRandomSeed",
+   "updateDirector",
+   "updateITimeControl",
+   "searchHierarchy",
+   "active",
+   "crossLinkAge",
+   "postPlayback",
+   "m_ControlDirectorAsset",
+   "m_SupportLoop",
+   "<controllingDirectors>k__BackingField",
+   "<controllingParticles>k__BackingField",
+   "m_Duration"
+  ],
+  "tree": [
+   {
+    "name": "k_MaxRandInt",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "prefabGameObject",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.GameObject"
+   },
+   {
+    "name": "k_EmptyDirectorsList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Playables.PlayableDirector"
+    }
+   },
+   {
+    "name": "k_EmptyParticlesList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.ParticleSystem"
+    }
+   },
+   {
+    "name": "updateParticle",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "particleRandomSeed",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "uint"
+   },
+   {
+    "name": "updateDirector",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "updateITimeControl",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "searchHierarchy",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "active",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "crossLinkAge",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "postPlayback",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "m_ControlDirectorAsset",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Playables.PlayableAsset"
+   },
+   {
+    "name": "m_SupportLoop",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "<controllingDirectors>k__BackingField",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "<controllingParticles>k__BackingField",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "m_Duration",
+    "kind": "prim",
+    "size": 8,
+    "align": 8,
+    "type": "double"
+   }
+  ]
+ },
+ "UnityEngine.UI.Button": {
+  "status": "poor",
+  "hard": 11,
+  "soft": 6,
+  "exact": 0,
+  "instances": 2,
+  "sampled": 2,
+  "reordered": true,
+  "order": [
+   "m_EnableCalled",
+   "m_Navigation",
+   "m_Transition",
+   "m_Colors",
+   "m_AnimationTriggers",
+   "m_Interactable",
+   "m_SpriteState",
+   "m_GroupsAllowInteraction",
+   "m_TargetGraphic",
+   "<isPointerInside>k__BackingField",
+   "<isPointerDown>k__BackingField",
+   "m_CanvasGroupCache",
+   "m_CurrentIndex",
+   "<hasSelection>k__BackingField",
+   "m_OnClick"
+  ],
+  "fields": [
+   "m_EnableCalled",
+   "m_Navigation",
+   "m_Transition",
+   "m_Colors",
+   "m_AnimationTriggers",
+   "m_Interactable",
+   "m_SpriteState",
+   "m_GroupsAllowInteraction",
+   "m_TargetGraphic",
+   "<isPointerInside>k__BackingField",
+   "<isPointerDown>k__BackingField",
+   "m_CanvasGroupCache",
+   "m_CurrentIndex",
+   "<hasSelection>k__BackingField",
+   "m_OnClick"
+  ],
+  "tree": [
+   {
+    "name": "m_EnableCalled",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "m_Navigation",
+    "kind": "struct",
+    "size": 56,
+    "align": 4,
+    "type": "UnityEngine.UI.Navigation",
+    "fields": [
+     {
+      "name": "m_Mode",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "m_WrapAround",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "m_SelectOnUp",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.UI.Selectable"
+     },
+     {
+      "name": "m_SelectOnDown",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.UI.Selectable"
+     },
+     {
+      "name": "m_SelectOnLeft",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.UI.Selectable"
+     },
+     {
+      "name": "m_SelectOnRight",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.UI.Selectable"
+     }
+    ]
+   },
+   {
+    "name": "m_Transition",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "m_Colors",
+    "kind": "struct",
+    "size": 88,
+    "align": 4,
+    "type": "UnityEngine.UI.ColorBlock",
+    "fields": [
+     {
+      "name": "m_NormalColor",
+      "kind": "struct",
+      "size": 16,
+      "align": 4,
+      "type": "UnityEngine.Color",
+      "fields": [
+       {
+        "name": "r",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "g",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "b",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "a",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "m_HighlightedColor",
+      "kind": "struct",
+      "size": 16,
+      "align": 4,
+      "type": "UnityEngine.Color",
+      "fields": [
+       {
+        "name": "r",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "g",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "b",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "a",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "m_PressedColor",
+      "kind": "struct",
+      "size": 16,
+      "align": 4,
+      "type": "UnityEngine.Color",
+      "fields": [
+       {
+        "name": "r",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "g",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "b",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "a",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "m_SelectedColor",
+      "kind": "struct",
+      "size": 16,
+      "align": 4,
+      "type": "UnityEngine.Color",
+      "fields": [
+       {
+        "name": "r",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "g",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "b",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "a",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "m_DisabledColor",
+      "kind": "struct",
+      "size": 16,
+      "align": 4,
+      "type": "UnityEngine.Color",
+      "fields": [
+       {
+        "name": "r",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "g",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "b",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "a",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "m_ColorMultiplier",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "m_FadeDuration",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "m_AnimationTriggers",
+    "kind": "struct",
+    "size": 40,
+    "align": 4,
+    "type": "UnityEngine.UI.AnimationTriggers",
+    "fields": [
+     {
+      "name": "kDefaultNormalAnimName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "kDefaultHighlightedAnimName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "kDefaultPressedAnimName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "kDefaultSelectedAnimName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "kDefaultDisabledAnimName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_NormalTrigger",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_HighlightedTrigger",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_PressedTrigger",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_SelectedTrigger",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "m_DisabledTrigger",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     }
+    ]
+   },
+   {
+    "name": "m_Interactable",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "m_SpriteState",
+    "kind": "struct",
+    "size": 48,
+    "align": 4,
+    "type": "UnityEngine.UI.SpriteState",
+    "fields": [
+     {
+      "name": "m_HighlightedSprite",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Sprite"
+     },
+     {
+      "name": "m_PressedSprite",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Sprite"
+     },
+     {
+      "name": "m_SelectedSprite",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Sprite"
+     },
+     {
+      "name": "m_DisabledSprite",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Sprite"
+     }
+    ]
+   },
+   {
+    "name": "m_GroupsAllowInteraction",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "m_TargetGraphic",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.UI.Graphic"
+   },
+   {
+    "name": "<isPointerInside>k__BackingField",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "<isPointerDown>k__BackingField",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "m_CanvasGroupCache",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.CanvasGroup"
+    }
+   },
+   {
+    "name": "m_CurrentIndex",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "<hasSelection>k__BackingField",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "m_OnClick",
+    "kind": "struct",
+    "size": 4,
+    "align": 4,
+    "type": "UnityEngine.Events.PersistentCallGroup",
+    "fields": [
+     {
+      "name": "m_Calls",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "struct",
+       "size": 60,
+       "align": 4,
+       "type": "UnityEngine.Events.PersistentCall",
+       "fields": [
+        {
+         "name": "m_Target",
+         "kind": "pptr",
+         "size": 12,
+         "align": 4,
+         "type": "UnityEngine.Object"
+        },
+        {
+         "name": "m_TargetAssemblyTypeName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "m_MethodName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "m_Mode",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "m_Arguments",
+         "kind": "struct",
+         "size": 29,
+         "align": 4,
+         "type": "UnityEngine.Events.ArgumentCache",
+         "fields": [
+          {
+           "name": "m_ObjectArgument",
+           "kind": "pptr",
+           "size": 12,
+           "align": 4,
+           "type": "UnityEngine.Object"
+          },
+          {
+           "name": "m_ObjectArgumentAssemblyTypeName",
+           "kind": "string",
+           "size": 4,
+           "align": 4
+          },
+          {
+           "name": "m_IntArgument",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "int"
+          },
+          {
+           "name": "m_FloatArgument",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "m_StringArgument",
+           "kind": "string",
+           "size": 4,
+           "align": 4
+          },
+          {
+           "name": "m_BoolArgument",
+           "kind": "prim",
+           "size": 1,
+           "align": 1,
+           "type": "bool"
+          }
+         ]
+        },
+        {
+         "name": "m_CallState",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "XNode.SkillLogicNode.FromBlackboardFloatNode": {
+  "status": "poor",
+  "hard": 4,
+  "soft": 2,
+  "exact": 0,
+  "instances": 1,
+  "sampled": 3,
+  "reordered": true,
+  "order": [
+   "graph",
+   "position",
+   "isUseReservedKey",
+   "isGlobal",
+   "ports",
+   "reservedKey",
+   "key",
+   "graphHotfix"
+  ],
+  "fields": [
+   "graph",
+   "position",
+   "isUseReservedKey",
+   "isGlobal",
+   "ports",
+   "reservedKey",
+   "key",
+   "graphHotfix"
+  ],
+  "tree": [
+   {
+    "name": "graph",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "XNode.NodeGraph"
+   },
+   {
+    "name": "position",
+    "kind": "struct",
+    "size": 8,
+    "align": 4,
+    "type": "UnityEngine.Vector2",
+    "fields": [
+     {
+      "name": "x",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "y",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "isUseReservedKey",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "isGlobal",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "ports",
+    "kind": "struct",
+    "size": 44,
+    "align": 4,
+    "type": "NodePortDictionary",
+    "fields": [
+     {
+      "name": "buckets",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     },
+     {
+      "name": "count",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "version",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "freeList",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "freeCount",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "VersionName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "HashSizeName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "KeyValuePairsName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "ComparerName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "keys",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "string",
+       "size": 4,
+       "align": 4
+      }
+     },
+     {
+      "name": "values",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "struct",
+       "size": 37,
+       "align": 4,
+       "type": "XNode.NodePort",
+       "fields": [
+        {
+         "name": "_fieldName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "_node",
+         "kind": "pptr",
+         "size": 12,
+         "align": 4,
+         "type": "XNode.Node"
+        },
+        {
+         "name": "_typeQualifiedName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "connections",
+         "kind": "array",
+         "size": 4,
+         "align": 4,
+         "elem": {
+          "name": "",
+          "kind": "struct",
+          "size": 20,
+          "align": 4,
+          "type": "PortConnection",
+          "fields": [
+           {
+            "name": "fieldName",
+            "kind": "string",
+            "size": 4,
+            "align": 4
+           },
+           {
+            "name": "node",
+            "kind": "pptr",
+            "size": 12,
+            "align": 4,
+            "type": "XNode.Node"
+           },
+           {
+            "name": "reroutePoints",
+            "kind": "array",
+            "size": 4,
+            "align": 4,
+            "elem": {
+             "name": "",
+             "kind": "struct",
+             "size": 8,
+             "align": 4,
+             "type": "UnityEngine.Vector2",
+             "fields": [
+              {
+               "name": "x",
+               "kind": "prim",
+               "size": 4,
+               "align": 4,
+               "type": "float"
+              },
+              {
+               "name": "y",
+               "kind": "prim",
+               "size": 4,
+               "align": 4,
+               "type": "float"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        {
+         "name": "_direction",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_connectionType",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_typeConstraint",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_dynamic",
+         "kind": "prim",
+         "size": 1,
+         "align": 1,
+         "type": "bool"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "name": "reservedKey",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   },
+   {
+    "name": "key",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "graphHotfix",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "XNode.NodeGraph"
+   }
+  ]
+ },
+ "XNode.SkillLogicNode.ParticleActionNode": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 28,
+  "exact": 1,
+  "instances": 1,
+  "sampled": 11,
+  "reordered": true,
+  "order": [
+   "position",
+   "particleSkillEffectData",
+   "graph",
+   "graphHotfix",
+   "targetCharId",
+   "isCreate",
+   "offsetOverride",
+   "removeParticleName",
+   "removeParticleUid",
+   "ports",
+   "particlePosType"
+  ],
+  "fields": [
+   "position",
+   "particleSkillEffectData",
+   "graph",
+   "graphHotfix",
+   "targetCharId",
+   "isCreate",
+   "offsetOverride",
+   "removeParticleName",
+   "removeParticleUid",
+   "ports",
+   "particlePosType"
+  ],
+  "tree": [
+   {
+    "name": "position",
+    "kind": "struct",
+    "size": 8,
+    "align": 4,
+    "type": "UnityEngine.Vector2",
+    "fields": [
+     {
+      "name": "x",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "y",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "particleSkillEffectData",
+    "kind": "struct",
+    "size": 113,
+    "align": 4,
+    "type": "GameLogic.ParticleSkillEffectData",
+    "fields": [
+     {
+      "name": "particlePrefab",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.GameObject"
+     },
+     {
+      "name": "particleName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "styleLimit",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "posType",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "boneName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "hookType",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "offset",
+      "kind": "struct",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Vector3",
+      "fields": [
+       {
+        "name": "x",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "y",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "z",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "angle",
+      "kind": "struct",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Vector3",
+      "fields": [
+       {
+        "name": "x",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "y",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "z",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "scale",
+      "kind": "struct",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Vector3",
+      "fields": [
+       {
+        "name": "x",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "y",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "z",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "isAffectedByTimeScale",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "isUseSelfTime",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "useSelfTime",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "randomUID",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "isUseForceField",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     },
+     {
+      "name": "forceFieldPrefeb",
+      "kind": "pptr",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.GameObject"
+     },
+     {
+      "name": "forceFieldName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "forceFieldHookUnit",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "forceFieldOffset",
+      "kind": "struct",
+      "size": 12,
+      "align": 4,
+      "type": "UnityEngine.Vector3",
+      "fields": [
+       {
+        "name": "x",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "y",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       },
+       {
+        "name": "z",
+        "kind": "prim",
+        "size": 4,
+        "align": 4,
+        "type": "float"
+       }
+      ]
+     },
+     {
+      "name": "followParentDither",
+      "kind": "prim",
+      "size": 1,
+      "align": 1,
+      "type": "bool"
+     }
+    ]
+   },
+   {
+    "name": "graph",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "XNode.NodeGraph"
+   },
+   {
+    "name": "graphHotfix",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "XNode.NodeGraph"
+   },
+   {
+    "name": "targetCharId",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "uint"
+   },
+   {
+    "name": "isCreate",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "offsetOverride",
+    "kind": "struct",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Vector3",
+    "fields": [
+     {
+      "name": "x",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "y",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "z",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "removeParticleName",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "removeParticleUid",
+    "kind": "prim",
+    "size": 8,
+    "align": 8,
+    "type": "ulong"
+   },
+   {
+    "name": "ports",
+    "kind": "struct",
+    "size": 44,
+    "align": 4,
+    "type": "NodePortDictionary",
+    "fields": [
+     {
+      "name": "buckets",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     },
+     {
+      "name": "count",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "version",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "freeList",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "freeCount",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "VersionName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "HashSizeName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "KeyValuePairsName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "ComparerName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "keys",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "string",
+       "size": 4,
+       "align": 4
+      }
+     },
+     {
+      "name": "values",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "struct",
+       "size": 37,
+       "align": 4,
+       "type": "XNode.NodePort",
+       "fields": [
+        {
+         "name": "_fieldName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "_node",
+         "kind": "pptr",
+         "size": 12,
+         "align": 4,
+         "type": "XNode.Node"
+        },
+        {
+         "name": "_typeQualifiedName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "connections",
+         "kind": "array",
+         "size": 4,
+         "align": 4,
+         "elem": {
+          "name": "",
+          "kind": "struct",
+          "size": 20,
+          "align": 4,
+          "type": "PortConnection",
+          "fields": [
+           {
+            "name": "fieldName",
+            "kind": "string",
+            "size": 4,
+            "align": 4
+           },
+           {
+            "name": "node",
+            "kind": "pptr",
+            "size": 12,
+            "align": 4,
+            "type": "XNode.Node"
+           },
+           {
+            "name": "reroutePoints",
+            "kind": "array",
+            "size": 4,
+            "align": 4,
+            "elem": {
+             "name": "",
+             "kind": "struct",
+             "size": 8,
+             "align": 4,
+             "type": "UnityEngine.Vector2",
+             "fields": [
+              {
+               "name": "x",
+               "kind": "prim",
+               "size": 4,
+               "align": 4,
+               "type": "float"
+              },
+              {
+               "name": "y",
+               "kind": "prim",
+               "size": 4,
+               "align": 4,
+               "type": "float"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        {
+         "name": "_direction",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_connectionType",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_typeConstraint",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_dynamic",
+         "kind": "prim",
+         "size": 1,
+         "align": 1,
+         "type": "bool"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "name": "particlePosType",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "int"
+   }
+  ]
+ },
+ "XNode.SkillLogicNode.ToBlackboardUintNode": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 4,
+  "exact": 1,
+  "instances": 1,
+  "sampled": 8,
+  "reordered": true,
+  "order": [
+   "graph",
+   "position",
+   "key",
+   "graphHotfix",
+   "isGlobal",
+   "ports",
+   "lifespan"
+  ],
+  "fields": [
+   "graph",
+   "position",
+   "key",
+   "graphHotfix",
+   "isGlobal",
+   "ports",
+   "lifespan"
+  ],
+  "tree": [
+   {
+    "name": "graph",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "XNode.NodeGraph"
+   },
+   {
+    "name": "position",
+    "kind": "struct",
+    "size": 8,
+    "align": 4,
+    "type": "UnityEngine.Vector2",
+    "fields": [
+     {
+      "name": "x",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     },
+     {
+      "name": "y",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "float"
+     }
+    ]
+   },
+   {
+    "name": "key",
+    "kind": "string",
+    "size": 4,
+    "align": 4
+   },
+   {
+    "name": "graphHotfix",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "XNode.NodeGraph"
+   },
+   {
+    "name": "isGlobal",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "ports",
+    "kind": "struct",
+    "size": 44,
+    "align": 4,
+    "type": "NodePortDictionary",
+    "fields": [
+     {
+      "name": "buckets",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "int"
+      }
+     },
+     {
+      "name": "count",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "version",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "freeList",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "freeCount",
+      "kind": "prim",
+      "size": 4,
+      "align": 4,
+      "type": "int"
+     },
+     {
+      "name": "VersionName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "HashSizeName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "KeyValuePairsName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "ComparerName",
+      "kind": "string",
+      "size": 4,
+      "align": 4
+     },
+     {
+      "name": "keys",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "string",
+       "size": 4,
+       "align": 4
+      }
+     },
+     {
+      "name": "values",
+      "kind": "array",
+      "size": 4,
+      "align": 4,
+      "elem": {
+       "name": "",
+       "kind": "struct",
+       "size": 37,
+       "align": 4,
+       "type": "XNode.NodePort",
+       "fields": [
+        {
+         "name": "_fieldName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "_node",
+         "kind": "pptr",
+         "size": 12,
+         "align": 4,
+         "type": "XNode.Node"
+        },
+        {
+         "name": "_typeQualifiedName",
+         "kind": "string",
+         "size": 4,
+         "align": 4
+        },
+        {
+         "name": "connections",
+         "kind": "array",
+         "size": 4,
+         "align": 4,
+         "elem": {
+          "name": "",
+          "kind": "struct",
+          "size": 20,
+          "align": 4,
+          "type": "PortConnection",
+          "fields": [
+           {
+            "name": "fieldName",
+            "kind": "string",
+            "size": 4,
+            "align": 4
+           },
+           {
+            "name": "node",
+            "kind": "pptr",
+            "size": 12,
+            "align": 4,
+            "type": "XNode.Node"
+           },
+           {
+            "name": "reroutePoints",
+            "kind": "array",
+            "size": 4,
+            "align": 4,
+            "elem": {
+             "name": "",
+             "kind": "struct",
+             "size": 8,
+             "align": 4,
+             "type": "UnityEngine.Vector2",
+             "fields": [
+              {
+               "name": "x",
+               "kind": "prim",
+               "size": 4,
+               "align": 4,
+               "type": "float"
+              },
+              {
+               "name": "y",
+               "kind": "prim",
+               "size": 4,
+               "align": 4,
+               "type": "float"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        },
+        {
+         "name": "_direction",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_connectionType",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_typeConstraint",
+         "kind": "prim",
+         "size": 4,
+         "align": 4,
+         "type": "int"
+        },
+        {
+         "name": "_dynamic",
+         "kind": "prim",
+         "size": 1,
+         "align": 1,
+         "type": "bool"
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "name": "lifespan",
+    "kind": "prim",
+    "size": 4,
+    "align": 4,
+    "type": "float"
+   }
+  ]
+ },
+ "ftLightmapsStorage": {
+  "status": "ok",
+  "hard": 0,
+  "soft": 3130,
+  "exact": 8,
+  "instances": 8,
+  "sampled": 8,
+  "reordered": true,
+  "order": [
+   "maps",
+   "masks",
+   "dirMaps",
+   "rnmMaps0",
+   "rnmMaps1",
+   "rnmMaps2",
+   "mapsMode",
+   "bakedRenderers",
+   "bakedIDs",
+   "bakedScaleOffset",
+   "bakedVertexColorMesh",
+   "nonBakedRenderers",
+   "bakedLights",
+   "bakedLightChannels",
+   "bakedRenderersTerrain",
+   "bakedIDsTerrain",
+   "bakedScaleOffsetTerrain",
+   "bakedLightProbesPaths",
+   "bakedObbs",
+   "assetList",
+   "usesRealtimeGI",
+   "uvOverlapAssetList",
+   "anyVolumes",
+   "emptyDirectionTex",
+   "compressedVolumes",
+   "idremap"
+  ],
+  "fields": [
+   "maps",
+   "masks",
+   "dirMaps",
+   "rnmMaps0",
+   "rnmMaps1",
+   "rnmMaps2",
+   "mapsMode",
+   "bakedRenderers",
+   "bakedIDs",
+   "bakedScaleOffset",
+   "bakedVertexColorMesh",
+   "nonBakedRenderers",
+   "bakedLights",
+   "bakedLightChannels",
+   "bakedRenderersTerrain",
+   "bakedIDsTerrain",
+   "bakedScaleOffsetTerrain",
+   "bakedLightProbesPaths",
+   "bakedObbs",
+   "assetList",
+   "usesRealtimeGI",
+   "uvOverlapAssetList",
+   "anyVolumes",
+   "emptyDirectionTex",
+   "compressedVolumes",
+   "idremap"
+  ],
+  "tree": [
+   {
+    "name": "maps",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Texture2D"
+    }
+   },
+   {
+    "name": "masks",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Texture2D"
+    }
+   },
+   {
+    "name": "dirMaps",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Texture2D"
+    }
+   },
+   {
+    "name": "rnmMaps0",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Texture2D"
+    }
+   },
+   {
+    "name": "rnmMaps1",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Texture2D"
+    }
+   },
+   {
+    "name": "rnmMaps2",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Texture2D"
+    }
+   },
+   {
+    "name": "mapsMode",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "bakedRenderers",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Renderer"
+    }
+   },
+   {
+    "name": "bakedIDs",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "bakedScaleOffset",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 16,
+     "align": 4,
+     "type": "UnityEngine.Vector4",
+     "fields": [
+      {
+       "name": "x",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "y",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "z",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "w",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "bakedVertexColorMesh",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Mesh"
+    }
+   },
+   {
+    "name": "nonBakedRenderers",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Renderer"
+    }
+   },
+   {
+    "name": "bakedLights",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Light"
+    }
+   },
+   {
+    "name": "bakedLightChannels",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "bakedRenderersTerrain",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "pptr",
+     "size": 12,
+     "align": 4,
+     "type": "UnityEngine.Terrain"
+    }
+   },
+   {
+    "name": "bakedIDsTerrain",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "bakedScaleOffsetTerrain",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 16,
+     "align": 4,
+     "type": "UnityEngine.Vector4",
+     "fields": [
+      {
+       "name": "x",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "y",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "z",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      },
+      {
+       "name": "w",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "bakedLightProbesPaths",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "string",
+     "size": 4,
+     "align": 4
+    }
+   },
+   {
+    "name": "bakedObbs",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "struct",
+     "size": 28,
+     "align": 4,
+     "type": "UnityEngine.OrientedBounds",
+     "fields": [
+      {
+       "name": "m_AABB",
+       "kind": "struct",
+       "size": 24,
+       "align": 4,
+       "type": "UnityEngine.Bounds",
+       "fields": [
+        {
+         "name": "m_Center",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "UnityEngine.Vector3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        },
+        {
+         "name": "m_Extent",
+         "kind": "struct",
+         "size": 12,
+         "align": 4,
+         "type": "UnityEngine.Vector3",
+         "fields": [
+          {
+           "name": "x",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "y",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          },
+          {
+           "name": "z",
+           "kind": "prim",
+           "size": 4,
+           "align": 4,
+           "type": "float"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "name": "m_EulerY",
+       "kind": "prim",
+       "size": 4,
+       "align": 4,
+       "type": "float"
+      }
+     ]
+    }
+   },
+   {
+    "name": "assetList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "string",
+     "size": 4,
+     "align": 4
+    }
+   },
+   {
+    "name": "usesRealtimeGI",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "uvOverlapAssetList",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   },
+   {
+    "name": "anyVolumes",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "emptyDirectionTex",
+    "kind": "pptr",
+    "size": 12,
+    "align": 4,
+    "type": "UnityEngine.Texture2D"
+   },
+   {
+    "name": "compressedVolumes",
+    "kind": "prim",
+    "size": 1,
+    "align": 1,
+    "type": "bool"
+   },
+   {
+    "name": "idremap",
+    "kind": "array",
+    "size": 4,
+    "align": 4,
+    "elem": {
+     "name": "",
+     "kind": "prim",
+     "size": 4,
+     "align": 4,
+     "type": "int"
+    }
+   }
+  ]
+ }
+}

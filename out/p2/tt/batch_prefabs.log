@@ -1,0 +1,262 @@
+20/4595 ok=20 fail=0 22s
+40/4595 ok=40 fail=0 43s
+60/4595 ok=60 fail=0 64s
+80/4595 ok=80 fail=0 86s
+100/4595 ok=100 fail=0 107s
+120/4595 ok=120 fail=0 128s
+140/4595 ok=140 fail=0 150s
+160/4595 ok=160 fail=0 171s
+180/4595 ok=180 fail=0 192s
+200/4595 ok=200 fail=0 214s
+220/4595 ok=220 fail=0 235s
+240/4595 ok=240 fail=0 257s
+260/4595 ok=260 fail=0 278s
+280/4595 ok=280 fail=0 299s
+300/4595 ok=300 fail=0 321s
+320/4595 ok=320 fail=0 342s
+340/4595 ok=340 fail=0 363s
+360/4595 ok=360 fail=0 384s
+380/4595 ok=380 fail=0 406s
+400/4595 ok=400 fail=0 427s
+420/4595 ok=420 fail=0 448s
+440/4595 ok=440 fail=0 470s
+460/4595 ok=460 fail=0 491s
+480/4595 ok=480 fail=0 513s
+500/4595 ok=500 fail=0 534s
+520/4595 ok=520 fail=0 555s
+540/4595 ok=540 fail=0 576s
+560/4595 ok=560 fail=0 597s
+580/4595 ok=580 fail=0 619s
+600/4595 ok=600 fail=0 640s
+620/4595 ok=620 fail=0 661s
+640/4595 ok=640 fail=0 682s
+660/4595 ok=660 fail=0 704s
+680/4595 ok=680 fail=0 725s
+700/4595 ok=700 fail=0 746s
+720/4595 ok=720 fail=0 767s
+740/4595 ok=740 fail=0 789s
+760/4595 ok=760 fail=0 811s
+780/4595 ok=780 fail=0 832s
+800/4595 ok=800 fail=0 853s
+820/4595 ok=820 fail=0 875s
+840/4595 ok=840 fail=0 896s
+860/4595 ok=860 fail=0 917s
+880/4595 ok=880 fail=0 938s
+900/4595 ok=900 fail=0 960s
+920/4595 ok=920 fail=0 981s
+940/4595 ok=940 fail=0 1003s
+960/4595 ok=960 fail=0 1024s
+980/4595 ok=980 fail=0 1045s
+1000/4595 ok=1000 fail=0 1067s
+1020/4595 ok=1020 fail=0 1088s
+1040/4595 ok=1040 fail=0 1109s
+1060/4595 ok=1060 fail=0 1130s
+1080/4595 ok=1080 fail=0 1152s
+1100/4595 ok=1100 fail=0 1173s
+1120/4595 ok=1120 fail=0 1194s
+1140/4595 ok=1140 fail=0 1216s
+1160/4595 ok=1160 fail=0 1237s
+1180/4595 ok=1180 fail=0 1258s
+1200/4595 ok=1200 fail=0 1280s
+1220/4595 ok=1220 fail=0 1301s
+1240/4595 ok=1240 fail=0 1322s
+1260/4595 ok=1260 fail=0 1343s
+1280/4595 ok=1280 fail=0 1365s
+1300/4595 ok=1300 fail=0 1386s
+1320/4595 ok=1320 fail=0 1408s
+1340/4595 ok=1340 fail=0 1429s
+1360/4595 ok=1360 fail=0 1451s
+1380/4595 ok=1380 fail=0 1473s
+1400/4595 ok=1400 fail=0 1495s
+1420/4595 ok=1420 fail=0 1516s
+1440/4595 ok=1440 fail=0 1538s
+1460/4595 ok=1460 fail=0 1559s
+1480/4595 ok=1480 fail=0 1581s
+1500/4595 ok=1500 fail=0 1602s
+1520/4595 ok=1520 fail=0 1623s
+1540/4595 ok=1540 fail=0 1645s
+1560/4595 ok=1560 fail=0 1666s
+1580/4595 ok=1580 fail=0 1688s
+1600/4595 ok=1600 fail=0 1710s
+1620/4595 ok=1620 fail=0 1731s
+1640/4595 ok=1640 fail=0 1753s
+1660/4595 ok=1660 fail=0 1774s
+1680/4595 ok=1680 fail=0 1795s
+1700/4595 ok=1700 fail=0 1817s
+1720/4595 ok=1720 fail=0 1838s
+1740/4595 ok=1740 fail=0 1860s
+1760/4595 ok=1760 fail=0 1881s
+1780/4595 ok=1780 fail=0 1903s
+1800/4595 ok=1800 fail=0 1924s
+1820/4595 ok=1820 fail=0 1946s
+1840/4595 ok=1840 fail=0 1968s
+1860/4595 ok=1860 fail=0 1989s
+1880/4595 ok=1880 fail=0 2011s
+1900/4595 ok=1900 fail=0 2032s
+1920/4595 ok=1920 fail=0 2054s
+1940/4595 ok=1940 fail=0 2075s
+1960/4595 ok=1960 fail=0 2097s
+1980/4595 ok=1980 fail=0 2118s
+2000/4595 ok=2000 fail=0 2140s
+2020/4595 ok=2020 fail=0 2161s
+2040/4595 ok=2040 fail=0 2183s
+2060/4595 ok=2060 fail=0 2205s
+2080/4595 ok=2080 fail=0 2227s
+2100/4595 ok=2100 fail=0 2248s
+2120/4595 ok=2120 fail=0 2270s
+2140/4595 ok=2140 fail=0 2291s
+2160/4595 ok=2160 fail=0 2313s
+2180/4595 ok=2180 fail=0 2334s
+2200/4595 ok=2200 fail=0 2356s
+2220/4595 ok=2220 fail=0 2378s
+2240/4595 ok=2240 fail=0 2399s
+2260/4595 ok=2260 fail=0 2421s
+2280/4595 ok=2280 fail=0 2443s
+2300/4595 ok=2300 fail=0 2465s
+2320/4595 ok=2320 fail=0 2486s
+2340/4595 ok=2340 fail=0 2508s
+2360/4595 ok=2360 fail=0 2529s
+2380/4595 ok=2380 fail=0 2551s
+2400/4595 ok=2400 fail=0 2572s
+2420/4595 ok=2420 fail=0 2594s
+2440/4595 ok=2440 fail=0 2616s
+2460/4595 ok=2460 fail=0 2638s
+2480/4595 ok=2480 fail=0 2659s
+2500/4595 ok=2500 fail=0 2681s
+2520/4595 ok=2520 fail=0 2703s
+2540/4595 ok=2540 fail=0 2725s
+2560/4595 ok=2560 fail=0 2746s
+2580/4595 ok=2580 fail=0 2768s
+2600/4595 ok=2600 fail=0 2789s
+2620/4595 ok=2620 fail=0 2811s
+2640/4595 ok=2640 fail=0 2832s
+2660/4595 ok=2660 fail=0 2854s
+2680/4595 ok=2680 fail=0 2876s
+2700/4595 ok=2700 fail=0 2898s
+2720/4595 ok=2720 fail=0 2920s
+2740/4595 ok=2740 fail=0 2942s
+2760/4595 ok=2760 fail=0 2963s
+2780/4595 ok=2780 fail=0 2985s
+2800/4595 ok=2800 fail=0 3006s
+2820/4595 ok=2820 fail=0 3028s
+2840/4595 ok=2840 fail=0 3050s
+2860/4595 ok=2860 fail=0 3071s
+2880/4595 ok=2880 fail=0 3093s
+2900/4595 ok=2900 fail=0 3115s
+2920/4595 ok=2920 fail=0 3136s
+2940/4595 ok=2940 fail=0 3158s
+2960/4595 ok=2960 fail=0 3180s
+2980/4595 ok=2980 fail=0 3202s
+3000/4595 ok=3000 fail=0 3223s
+3020/4595 ok=3020 fail=0 3245s
+3040/4595 ok=3040 fail=0 3267s
+3060/4595 ok=3060 fail=0 3288s
+3080/4595 ok=3080 fail=0 3310s
+3100/4595 ok=3100 fail=0 3332s
+3120/4595 ok=3120 fail=0 3354s
+3140/4595 ok=3140 fail=0 3376s
+3160/4595 ok=3160 fail=0 3397s
+3180/4595 ok=3180 fail=0 3419s
+3200/4595 ok=3200 fail=0 3441s
+3220/4595 ok=3220 fail=0 3462s
+3240/4595 ok=3240 fail=0 3484s
+3260/4595 ok=3260 fail=0 3506s
+3280/4595 ok=3280 fail=0 3527s
+3300/4595 ok=3300 fail=0 3549s
+3320/4595 ok=3320 fail=0 3571s
+3340/4595 ok=3340 fail=0 3592s
+3360/4595 ok=3360 fail=0 3614s
+3380/4595 ok=3380 fail=0 3636s
+3400/4595 ok=3400 fail=0 3657s
+3420/4595 ok=3420 fail=0 3679s
+3440/4595 ok=3440 fail=0 3701s
+3460/4595 ok=3460 fail=0 3722s
+3480/4595 ok=3480 fail=0 3744s
+3500/4595 ok=3500 fail=0 3766s
+3520/4595 ok=3520 fail=0 3787s
+3540/4595 ok=3540 fail=0 3809s
+3560/4595 ok=3560 fail=0 3831s
+3580/4595 ok=3580 fail=0 3853s
+3600/4595 ok=3600 fail=0 3874s
+3620/4595 ok=3620 fail=0 3896s
+3640/4595 ok=3640 fail=0 3918s
+3660/4595 ok=3660 fail=0 3939s
+3680/4595 ok=3680 fail=0 3961s
+3700/4595 ok=3700 fail=0 3982s
+3720/4595 ok=3720 fail=0 4004s
+3740/4595 ok=3740 fail=0 4025s
+3760/4595 ok=3760 fail=0 4047s
+3780/4595 ok=3780 fail=0 4069s
+3800/4595 ok=3800 fail=0 4090s
+3820/4595 ok=3820 fail=0 4112s
+3840/4595 ok=3840 fail=0 4134s
+3860/4595 ok=3860 fail=0 4155s
+3880/4595 ok=3880 fail=0 4177s
+3900/4595 ok=3900 fail=0 4198s
+3920/4595 ok=3920 fail=0 4220s
+3940/4595 ok=3940 fail=0 4241s
+3960/4595 ok=3960 fail=0 4262s
+3980/4595 ok=3980 fail=0 4284s
+4000/4595 ok=4000 fail=0 4305s
+4020/4595 ok=4020 fail=0 4327s
+4040/4595 ok=4040 fail=0 4348s
+4060/4595 ok=4060 fail=0 4370s
+4080/4595 ok=4080 fail=0 4392s
+4100/4595 ok=4100 fail=0 4413s
+4120/4595 ok=4120 fail=0 4435s
+4140/4595 ok=4140 fail=0 4457s
+4160/4595 ok=4160 fail=0 4478s
+4180/4595 ok=4180 fail=0 4500s
+4200/4595 ok=4200 fail=0 4521s
+4220/4595 ok=4220 fail=0 4543s
+4240/4595 ok=4240 fail=0 4565s
+4260/4595 ok=4260 fail=0 4586s
+4280/4595 ok=4280 fail=0 4608s
+4300/4595 ok=4300 fail=0 4630s
+4320/4595 ok=4320 fail=0 4651s
+4340/4595 ok=4340 fail=0 4673s
+4360/4595 ok=4360 fail=0 4694s
+4380/4595 ok=4380 fail=0 4716s
+4400/4595 ok=4400 fail=0 4738s
+4420/4595 ok=4420 fail=0 4759s
+4440/4595 ok=4440 fail=0 4781s
+4460/4595 ok=4460 fail=0 4804s
+  FAIL assets/res/prefabs/sceneitem/special/p_itemmesh_greatcrane.prefab.ab  line 43, in get_typetree_node
+    class_info = get_typetree().ClassInformation[class_id].getVersionedClass(tpk_version)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 770532088
+
+4480/4595 ok=4479 fail=1 4826s
+4500/4595 ok=4498 fail=2 4848s
+  FAIL assets/res/prefabs/cutscene/c02/cs_c02_sh_02_sunwindharbortransform.prefab.ab  line 43, in get_typetree_node
+    class_info = get_typetree().ClassInformation[class_id].getVersionedClass(tpk_version)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 770532088
+
+4520/4595 ok=4518 fail=2 4871s
+4540/4595 ok=4538 fail=2 4894s
+4560/4595 ok=4557 fail=3 4918s
+  FAIL assets/res/prefabs/team/chunks/p_ui_scenes.prefab.ab  line 43, in get_typetree_node
+    class_info = get_typetree().ClassInformation[class_id].getVersionedClass(tpk_version)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 770532088
+
+  FAIL assets/res/prefabs/team/chunks/p_ui_scenes_02.prefab.ab  line 43, in get_typetree_node
+    class_info = get_typetree().ClassInformation[class_id].getVersionedClass(tpk_version)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 770532088
+
+4580/4595 ok=4576 fail=4 4942s
+  FAIL assets/res/prefabs/cutscene/c01/cs_c01_cm_08_bossbattleend.prefab.ab  line 43, in get_typetree_node
+    class_info = get_typetree().ClassInformation[class_id].getVersionedClass(tpk_version)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 770532088
+
+  FAIL assets/res/prefabs/team/chunks/p_ui_scenes_03.prefab.ab  line 43, in get_typetree_node
+    class_info = get_typetree().ClassInformation[class_id].getVersionedClass(tpk_version)
+                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^
+KeyError: 770532088
+
+4595/4595 ok=4589 fail=6 4965s
+done 4595 bundles: ok=4589 fail=6 skipped=0 in 4964.9s -> D:\tools\test\prefabs\ab
+manifest: D:\tools\test\prefabs\manifest.jsonl

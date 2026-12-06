@@ -1,0 +1,30 @@
+{
+ "scanned": 13196,
+ "perRole": {
+  "Color": 9463,
+  "Mask": 866,
+  "Normal": 1270,
+  "Lightmap": 1471,
+  "Vat": 13,
+  "Vfx": 11,
+  "UI": 102
+ },
+ "perFormat": {
+  "BC7": 11047,
+  "BC4": 866,
+  "BC5": 1270,
+  "RGBAHalf": 13
+ },
+ "roleFormat": {
+  "Color/BC7": 9463,
+  "Mask/BC4": 866,
+  "Normal/BC5": 1270,
+  "Lightmap/BC7": 1471,
+  "Vat/RGBAHalf": 13,
+  "Vfx/BC7": 11,
+  "UI/BC7": 102
+ },
+ "formatMismatch": [],
+ "srgbMismatch": [],
+ "mipMismatch": []
+}

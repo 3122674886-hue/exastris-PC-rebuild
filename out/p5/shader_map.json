@@ -1,0 +1,706 @@
+{
+ "DefaultMaterial": {
+  "shader": "?",
+  "keywords": ""
+ },
+ "M_C00_Golden_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Train_Inside_Wall_003_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Chair_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Chair_002": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Chair_003": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Clouds_001_01": {
+  "shader": "Elrond/Sky/Cloud_Mid",
+  "keywords": ""
+ },
+ "M_C01_Clouds_002_01": {
+  "shader": "Elrond/Sky/Cloud_Mid",
+  "keywords": ""
+ },
+ "M_C01_Clouds_002_03": {
+  "shader": "Elrond/Sky/Cloud_Mid",
+  "keywords": ""
+ },
+ "M_C01_Clouds_002_05": {
+  "shader": "Elrond/Sky/Cloud_Mid",
+  "keywords": ""
+ },
+ "M_C01_CrabLair_Stairs_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_CrabLair_Tunnel_Road_002": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_DecorativeDecal_001_01": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ },
+ "M_C01_Desk_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Desk_002": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_ExteriorWalLeaking_001_01": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ },
+ "M_C01_ExteriorWall_002_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_ExteriorWall_002_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_ExteriorWall_002_05": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_ExteriorWall_002_06": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneraMetalSkirtingLine_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C01_GeneralBlackFloor_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneralBlack_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneralBlack_001_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneralBlue_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneralBlue_001_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneralBluekFloor_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_GeneralMetal_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C01_GeneralMetal_001_02": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C01_GeneralMetal_001_03": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C01_GeneralMetal_001_06": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C01_GeneralMetal_001_07": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C01_Jar_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_POI_RailwayStation_1_BoxFog_01": {
+  "shader": "Elrond/Elrond_VolumetricFogRayMarching",
+  "keywords": "_NOISEON"
+ },
+ "M_C01_POI_RailwayStation_1_BoxFog_02": {
+  "shader": "Elrond/Elrond_VolumetricFogRayMarching",
+  "keywords": ""
+ },
+ "M_C01_POI_RailwayStation_1_Object_Light_01": {
+  "shader": "Elrond/Object_Light",
+  "keywords": ""
+ },
+ "M_C01_POI_RailwayStation_1_Sky_001": {
+  "shader": "Elrond/Skybox_C02",
+  "keywords": "_INVERSEACES"
+ },
+ "M_C01_Pillar_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Plaza_Ornaments_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Bridge_Floor_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Ground_007_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Mural_001_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_A_Floor_001_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_A_Wall_001_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_A_Wall_004_01_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_E_Floor_001_02_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_E_Wall_004_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_E_Wall_005_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_RS_Station_Room_F_Wall_005_08_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C01_Sculpture_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Sculpture_004": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_SkyCube_Fog_001_01": {
+  "shader": "Elrond/Scene_Effect",
+  "keywords": "_SOFT"
+ },
+ "M_C01_SkyCube_Fog_001_02": {
+  "shader": "Elrond/Scene_Effect",
+  "keywords": "_SOFT"
+ },
+ "M_C01_SkyCube_Fog_002_01": {
+  "shader": "Elrond/Elrond_VolumetricFogRayMarching",
+  "keywords": "_NOISEON"
+ },
+ "M_C01_Station_Billboard_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Billboard_002": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Billboard_003": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_ColumnHead_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Columnbase_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Crane_001": {
+  "shader": "Elrond/Object",
+  "keywords": "_SPEFF"
+ },
+ "M_C01_Station_Door_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Door_001_02_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Door_001_02_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Door_lines": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ },
+ "M_C01_Station_Handrail_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Handrail_001_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_InternalGuard_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Internal_Mural_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Internal_Stairs_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Pool_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Road_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": "_TERRAINFUSION"
+ },
+ "M_C01_Station_Road_003_01": {
+  "shader": "Elrond/Object",
+  "keywords": "_ALPHA_OFF _TERRAINFUSION"
+ },
+ "M_C01_Station_Road_005_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Shed_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Station_Stairs_001": {
+  "shader": "Elrond/Object",
+  "keywords": "_TERRAINFUSION"
+ },
+ "M_C01_Station_Stairs_002": {
+  "shader": "Elrond/Object",
+  "keywords": "_TERRAINFUSION"
+ },
+ "M_C01_Station_TriangleWall_Decal_001": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ },
+ "M_C01_Station_UniversalPattern_Decal_001": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ },
+ "M_C01_Station_UniversalPattern_Decal_002": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ },
+ "M_C01_Station_Water_001": {
+  "shader": "Elrond/Water",
+  "keywords": "_CAUSTICS _ENERGY _FOAM _SSPR_ON"
+ },
+ "M_C01_Station_Water_002": {
+  "shader": "Elrond/StreamWater",
+  "keywords": "_CAUSTICS _ENERGY _FOAM"
+ },
+ "M_C01_Stele_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C01_Turnstile_001": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C02_MetalBox_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C02_MetalStoneBox_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C02_MetalStoneBox_002_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_RS_Billboard_X": {
+  "shader": "Elrond/Billboard",
+  "keywords": ""
+ },
+ "M_RS_Billboard_Y": {
+  "shader": "Elrond/Billboard",
+  "keywords": ""
+ },
+ "M_RailwayStation_1_001_T4M": {
+  "shader": "Elrond/Surface/TerrainT4M",
+  "keywords": ""
+ },
+ "M_RailwayStation_1_002_T4M": {
+  "shader": "Elrond/Surface/TerrainT4M",
+  "keywords": ""
+ },
+ "M_Smoke102_00_03": {
+  "shader": "Elrond/Scene_Effect",
+  "keywords": "_MASK _NOISE _SOFT"
+ },
+ "M_Smoke350_00_50": {
+  "shader": "Elrond/Scene_Effect",
+  "keywords": "_MASK _NOISE _SOFT"
+ },
+ "M_C01_Rock_003_01": {
+  "shader": "Elrond/Scene/Rock",
+  "keywords": "_TERRAINFUSION _YBlend"
+ },
+ "M_Rock_HLOD_04_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_24_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_05_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_19_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_18_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_07_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_03_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_02_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_15_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_03_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_14_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_40_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_17_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_16_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_11_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_06_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_05_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_08_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_01_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_23_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_21_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_07_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_20_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_22_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_02_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_41_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_10_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_13_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_09_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_08_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_38_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_19_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_39_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_27_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_01_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_04_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_26_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_33_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_36_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_35_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_12_Rock_T2": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_34_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_09_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_10_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_37_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_25_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_17_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_28_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_21_Area_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_12_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_42_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_46_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_15_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_22_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_45_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_20_Area_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_11_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_29_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_18_Area_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_31_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_30_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_13_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_43_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_44_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_32_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_16_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_48_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_49_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_Rock_HLOD_14_Rock": {
+  "shader": "Elrond/Object_HLOD",
+  "keywords": "_HLOD_FULLFACTORBAKE"
+ },
+ "M_C00_BlackWall_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Black_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Train_Bed_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Train_Inside_Floor_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C00_Train_Inside_Floor_001_01_Decal": {
+  "shader": "Elrond/Object",
+  "keywords": "_BRUSH"
+ },
+ "M_C00_Train_Inside_Wall_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Train_Inside_Wall_002_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Train_Inside_Window_002_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_Train_Outside_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_WhiteWall_001_01": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C00_WhiteWall_001_01_T4M": {
+  "shader": "Elrond/MultiLayer",
+  "keywords": ""
+ },
+ "M_C00_WhiteWall_001_02": {
+  "shader": "Elrond/Object",
+  "keywords": ""
+ },
+ "M_C02_SH_EngineArea_Object_Light_06": {
+  "shader": "Elrond/Object_Light",
+  "keywords": ""
+ },
+ "M_C02_TriangleWall_Decal_001": {
+  "shader": "Elrond/Decal",
+  "keywords": "_ALPHA_ON"
+ }
+}

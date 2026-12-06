@@ -1,0 +1,257 @@
+{
+ "picks": 25,
+ "ok": 25,
+ "secs": 7.6,
+ "items": [
+  {
+   "pid": 2149079809827324432,
+   "name": "T_C01_Village_Sofa_001_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 2.816
+  },
+  {
+   "pid": -3720965877488748181,
+   "name": "T_C02_SandBridge_004_01_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.054
+  },
+  {
+   "pid": 5267547806361188132,
+   "name": "T_CarveStela_001_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.058
+  },
+  {
+   "pid": -7484218407184433505,
+   "name": "T_C01_Blocking_008_01_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.063
+  },
+  {
+   "pid": -6572499020909314514,
+   "name": "T_C03_SacrificialAltar_001_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.068
+  },
+  {
+   "pid": -5910036697836268193,
+   "name": "T_C02_Shrub_003_01_02_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.08
+  },
+  {
+   "pid": 4121187602287931668,
+   "name": "T_C01_Rock_001_05_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.071
+  },
+  {
+   "pid": -7135659511080332978,
+   "name": "T_C03_Ladder_001_NRM",
+   "ok": true,
+   "w": 2048,
+   "h": 2048,
+   "fmt": 50,
+   "mips": 12,
+   "sec": 0.147
+  },
+  {
+   "pid": 9192579584140172592,
+   "name": "T_C01_StonePillar_002_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.076
+  },
+  {
+   "pid": -1404289959092053660,
+   "name": "T_C03_Sun_001_02_02_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.363
+  },
+  {
+   "pid": -7824313687144247192,
+   "name": "T_C02_Market_Fabric_002_A_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.064
+  },
+  {
+   "pid": -6136702329094801871,
+   "name": "T_C01_ExteriorWall_002_04_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.083
+  },
+  {
+   "pid": 6473954064678392006,
+   "name": "T_C01_Blocking_004_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.067
+  },
+  {
+   "pid": 6104314628958713560,
+   "name": "T_C01_ExteriorWall_002_06_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.089
+  },
+  {
+   "pid": -6648230716501572415,
+   "name": "T_UI_Skilltree_N",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.113
+  },
+  {
+   "pid": -471502175091179870,
+   "name": "T_Box_007_02_NRM",
+   "ok": true,
+   "w": 512,
+   "h": 512,
+   "fmt": 50,
+   "mips": 10,
+   "sec": 0.077
+  },
+  {
+   "pid": -6070789114639335504,
+   "name": "T_C01_ExternalWallMixedBrushing_002_18_T4M_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.082
+  },
+  {
+   "pid": 6261467454203135290,
+   "name": "T_Common_WaterFall_02_Mask",
+   "ok": true,
+   "w": 128,
+   "h": 256,
+   "fmt": 48,
+   "mips": 1,
+   "sec": 0.029
+  },
+  {
+   "pid": -7075800650270419550,
+   "name": "T_C02_Market_Platform_001_Wall_Mask",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.031
+  },
+  {
+   "pid": -4802464507899011315,
+   "name": "T_C01_B2_BigPillar_002_04_a_Mask",
+   "ok": true,
+   "w": 256,
+   "h": 256,
+   "fmt": 48,
+   "mips": 9,
+   "sec": 0.038
+  },
+  {
+   "pid": -988227957258984085,
+   "name": "T_C01_Station_Vat_001_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.092
+  },
+  {
+   "pid": -6931901985545390041,
+   "name": "T_C01_ExternalWallMixedBrushing_002_02_T4M_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.073
+  },
+  {
+   "pid": 5316960832927727519,
+   "name": "T_C03_Switch_001_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.092
+  },
+  {
+   "pid": -7426952060903249145,
+   "name": "T_C03_Hall_Oldgold_03_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.069
+  },
+  {
+   "pid": -1138372506907423615,
+   "name": "T_C02_Lighthouse_Door_001_01_NRM",
+   "ok": true,
+   "w": 1024,
+   "h": 1024,
+   "fmt": 50,
+   "mips": 11,
+   "sec": 0.071
+  }
+ ]
+}

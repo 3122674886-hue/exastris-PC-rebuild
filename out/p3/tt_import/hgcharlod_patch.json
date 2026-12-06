@@ -1,0 +1,25 @@
+{
+ "class": "HGCharLODGroup",
+ "field": "lods[].elem (HGCharLOD)",
+ "current_fitted": [
+  "bool isLODRendererValid",
+  "array<HGCharLODMeshInfo> lodMeshInfos"
+ ],
+ "observed_layout": [
+  "bool isLODRendererValid",
+  "string _lodMeshPath",
+  "string _lodRendererName"
+ ],
+ "notes": [
+  "<lodRendererCache>k__BackingField (PPtr) is not serialized",
+  "array wrapper adds a 4-byte count that the payload does not have"
+ ],
+ "evidence": {
+  "bundle": "assets/res/prefabs/characters/bighan/p_ms_tpose_hero_05_cg.prefab.ab",
+  "size": 392,
+  "trailing": null
+ },
+ "still_broken": [
+  "objects with size >= 700 bytes (layout variant not yet resolved)"
+ ]
+}

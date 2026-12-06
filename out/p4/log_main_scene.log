@@ -1,0 +1,390 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Connection attempt to the License Client on channel: "LicenseClient-ASUS" failed because channel doesn't exist; code: "0x80000002"
+[Licensing::Module] Successfully launched the LicensingClient (PId: 14284)
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-ASUS"
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.12.0+3acf7bc
+  Session Id:              0b25a7432de44ecf80b3a5648c7f7d7e
+  Correlation Id:          55abfd457754104134551d317cf2c138
+  External correlation Id: 3635733112515942798
+  Machine Id:              AA9uMFbuhH40GoN53c9VBgERbx4=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-ASUS" (connect: 0.46s, validation: 0.04s, handshake: 1.75s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-ASUS-notifications"
+[Licensing::Module] Connected to LicensingClient (PId: 14284, launch time: 0.00, total connection time: 2.25s)
+Entitlement-based licensing initiated
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+Built from '2020.3/china_unity/release' branch; Version is '2020.3.45f1c1 (562c32a43b4f) revision 5647410'; Using compiler version '192528614'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26200) 64bit CoreCountrySpecific' Language: 'zh' Physical Memory: 16003 MB
+[Licensing::Client] Successfully resolved entitlements
+[Licensing::Module] Serial number assigned to: "F4-8FTC-CE2R-5RCY-4WJ9-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+[Package Manager] Server::Start -- Port 56607 was selected
+
+COMMAND LINE ARGUMENTS:
+D:\tools\unity_dl\Unity 2020.3.45f1c1\Editor\Unity.exe
+-batchmode
+-quit
+-projectPath
+D:\tools\test\scene\proj\ExportedProject
+-executeMethod
+ShowScene.Run
+-logFile
+D:/Desktop/ExAstris/out/p4/log_main_scene.log
+Successfully changed project path to: D:\tools\test\scene\proj\ExportedProject
+D:/tools/test/scene/proj/ExportedProject
+Using Asset Import Pipeline V2.
+Player connection [16628] Host "[IP] 10.7.216.162 [Port] 55496 [Flags] 2 [Guid] 1274128937 [EditorId] 1274128937 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-NH7R1FAQ) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [16628] Host "[IP] 10.7.216.162 [Port] 55496 [Flags] 2 [Guid] 1274128937 [EditorId] 1274128937 [Version] 1048832 [Id] WindowsEditor(7,LAPTOP-NH7R1FAQ) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+AS: AutoStreaming module initializing.[Licensing::Client] Successfully resolved entitlements
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Done checking package constraints in 0.00s seconds
+[Package Manager] 
+Registered 33 packages:
+  Built-in packages:
+    com.unity.modules.ai@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.umbra@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.umbra@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+    com.unity.modules.uielementsnative@1.0.0 (location: D:\tools\test\scene\proj\ExportedProject\Library\PackageCache\com.unity.modules.uielementsnative@1.0.0)
+
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.31s seconds
+Refreshing native plugins compatible for Editor in 96.37 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2020.3.45f1c1 (562c32a43b4f)
+[Subsystems] Discovering subsystems at path D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/tools/test/scene/proj/ExportedProject/Assets
+GfxDevice: creating device client; threaded=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 4060 Laptop GPU (ID=0x28e0)
+    Vendor:   
+    VRAM:     7956 MB
+    Driver:   32.0.16.1714
+[Licensing::Client] Successfully resolved entitlements
+Initialize mono
+Mono path[0] = 'D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/Managed'
+Mono path[1] = 'D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit'
+Mono config path = 'D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56316
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: D:/tools/unity_dl/Unity 2020.3.45f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.000536 seconds.
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 94.39 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.424 seconds
+Domain Reload Profiling:
+	ReloadAssembly (424ms)
+		BeginReloadAssembly (36ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (0ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (1ms)
+		EndReloadAssembly (345ms)
+			LoadAssemblies (36ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (90ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (17ms)
+			SetupLoadedEditorAssemblies (174ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (94ms)
+				BeforeProcessingInitializeOnLoad (6ms)
+				ProcessInitializeOnLoadAttributes (52ms)
+				ProcessInitializeOnLoadMethodAttributes (19ms)
+				AfterProcessingInitializeOnLoad (0ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (0ms)
+Platform modules already initialized, skipping
+Validating Project structure ... 0.037042 seconds.
+[Licensing::Client] Successfully resolved entitlements
+
+LICENSE SYSTEM [2026125 10:47:59] Next license update check is after 2026-12-06T02:47:54
+
+Shader import version has changed; will reimport all shaders...
+Upgrading shader files ...0.042714 seconds.
+Application.AssetDatabase Initial Script Refresh Start
+Registering precompiled user dll's ...
+Registered in 0.000795 seconds.
+AssetDatabase: script compilation time: 0.015285s
+Begin MonoManager ReloadAssembly
+Native extension for WindowsStandalone target not found
+Refreshing native plugins compatible for Editor in 1.07 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Mono: successfully reloaded assembly
+- Completed reload, in  0.430 seconds
+Domain Reload Profiling:
+	ReloadAssembly (431ms)
+		BeginReloadAssembly (89ms)
+			ExecutionOrderSort (0ms)
+			DisableScriptedObjects (2ms)
+			BackupInstance (0ms)
+			ReleaseScriptingObjects (0ms)
+			CreateAndSetChildDomain (16ms)
+		EndReloadAssembly (306ms)
+			LoadAssemblies (30ms)
+			RebuildTransferFunctionScriptingTraits (0ms)
+			SetupTypeCache (95ms)
+			ReleaseScriptCaches (0ms)
+			RebuildScriptCaches (20ms)
+			SetupLoadedEditorAssemblies (114ms)
+				LogAssemblyErrors (0ms)
+				InitializePlatformSupportModulesInManaged (3ms)
+				SetLoadedEditorAssemblies (0ms)
+				RefreshPlugins (1ms)
+				BeforeProcessingInitializeOnLoad (15ms)
+				ProcessInitializeOnLoadAttributes (86ms)
+				ProcessInitializeOnLoadMethodAttributes (6ms)
+				AfterProcessingInitializeOnLoad (1ms)
+				EditorAssembliesLoaded (0ms)
+			ExecutionOrderSort2 (0ms)
+			AwakeInstancesAfterBackupRestoration (1ms)
+Platform modules already initialized, skipping
+RefreshInfo: InitialScriptRefreshV2(NoUpdateAssetOptions) scanfilter:  ... 1 filters
+RefreshProfiler: Total: 724.942ms
+	InvokeBeforeRefreshCallbacks: 0.199ms
+	ApplyChangesToAssetFolders: 0.030ms
+	Scan: 116.450ms
+	OnSourceAssetsModified: 0.000ms
+	InitializeImportedAssetsSnapshot: 0.112ms
+	GetAllGuidsForCategorization: 1.125ms
+	CategorizeAssets: 90.937ms
+	ImportAndPostprocessOutOfDateAssets: 493.685ms (476.927ms without children)
+		CompileScripts: 15.779ms
+		PostProcessAllAssets: 0.000ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.750ms
+		InitializingProgressBar: 0.004ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.190ms
+		RestoreLoadedAssetsState: 0.035ms
+	ReloadSourceAssets: 0.037ms
+	UnloadImportedAssets: 0.003ms
+	Hotreload: 0.518ms
+	FixTempGuids: 0.003ms
+	UnloadStreamsBegin: 0.185ms
+	LoadedImportedAssetsSnapshotReleaseGCHandles: 0.003ms
+	GetLoadedSourceAssetsSnapshot: 0.058ms
+	PersistCurrentRevisions: 1.666ms
+	UnloadStreamsEnd: 0.844ms
+	GenerateScriptTypeHashes: 0.014ms
+	Untracked: 19.088ms
+Application.AssetDatabase Initial Script Refresh End
+Application.AssetDatabase.Refresh Start
+Registering precompiled user dll's ...
+Registered in 0.001194 seconds.
+Refreshing native plugins compatible for Editor in 1.14 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Refresh completed in 0.273153 seconds.
+RefreshInfo: RefreshV2(ForceSynchronousImport) scanfilter: 
+RefreshProfiler: Total: 273.141ms
+Application.AssetDatabase.Refresh End
+RefreshInfo: StopAssetImportingV2(ForceSynchronousImport) scanfilter: 
+RefreshProfiler: Total: 2.417ms
+Registering precompiled user dll's ...
+Registered in 0.001013 seconds.
+Refresh completed in 0.100483 seconds.
+RefreshInfo: RefreshV2(NoUpdateAssetOptions) scanfilter: 
+RefreshProfiler: Total: 100.467ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.03 seconds
+Initializing Unity extensions:
+Unloading 188 Unused Serialized files (Serialized files now loaded: 0)
+System memory in use before: 93.1 MB.
+System memory in use after: 92.0 MB.
+
+Unloading 924 unused Assets to reduce memory usage. Loaded Objects now: 734.
+Total: 2.157700 ms (FindLiveObjects: 0.089000 ms CreateObjectMapping: 0.020500 ms MarkObjects: 1.358400 ms  DeleteObjects: 0.688900 ms)
+
+ProgressiveSceneManager::Cancel()
+Opening scene 'Assets/Scenes/RailwayStation.unity'
+Unloading 3 Unused Serialized files (Serialized files now loaded: 0)
+[Licensing::Client] Successfully resolved entitlements
+Loaded scene 'Assets/Scenes/RailwayStation.unity'
+	Deserialize:            106.747 ms
+	Integration:            97.684 ms
+	Integration of assets:  1.171 ms
+	Thread Wait Time:       -0.317 ms
+	Total Operation Time:   205.285 ms
+System memory in use before: 103.2 MB.
+System memory in use after: 103.5 MB.
+
+Unloading 1 unused Assets to reduce memory usage. Loaded Objects now: 6813.
+Total: 3.349400 ms (FindLiveObjects: 0.276400 ms CreateObjectMapping: 0.052300 ms MarkObjects: 3.002900 ms  DeleteObjects: 0.016800 ms)
+
+[SHOW] huge-culled=1 :: P_C01_POI_RailwayStation_1_Sky_001 ext=346410
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:104)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 104)
+
+[SHOW] RailwayStation renderers=1127 used=1101 baked=False center=(-1162.0, -45.2, 42.9) radius=524.5
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:134)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 134)
+
+[SHOW] skybox=pano yaw=0.0 exp=1.00
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:ApplySkyPano () (at Assets/Editor/ShowScene.cs:404)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:163)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 404)
+
+[SHOW] clouds tuned n=10 opacity=0.35
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:TuneClouds () (at Assets/Editor/ShowScene.cs:506)
+ShowScene:ApplySkyPano () (at Assets/Editor/ShowScene.cs:406)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:163)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 506)
+
+[SHOW] shot 1 q=0.079676,0.479217,-0.043738,0.872977 fov=55.000
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:Shot (UnityEngine.Camera,UnityEngine.RenderTexture,UnityEngine.Vector3,UnityEngine.Vector3,int,string) (at Assets/Editor/ShowScene.cs:985)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:221)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 985)
+
+[SHOW] wrote D:\Desktop\ExAstris\out\p4\main_scene.png
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:Shot (UnityEngine.Camera,UnityEngine.RenderTexture,UnityEngine.Vector3,UnityEngine.Vector3,int,string) (at Assets/Editor/ShowScene.cs:1038)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:221)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 1038)
+
+[SHOW] jobfile shots=1 from D:/Desktop/ExAstris/out/p4/job_native_pose.txt
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object)
+UnityEngine.Debug:Log (object)
+ShowScene:Run () (at Assets/Editor/ShowScene.cs:223)
+
+(Filename: Assets/Editor/ShowScene.cs Line: 223)
+
+Batchmode quit successfully invoked - shutting down!
+[Performance] WinEditorMain                                               :        1 samples, Peak.  2.97 s (1.0x), Avg.  2.97 s, Total. 2.966 s (38.6%)
+[Performance] WinEditorMain.ConfigureCrashHandler                         :        1 samples, Peak.  13.9 us (1.0x), Avg.  13.9 us, Total. 13.90 us (0.0%)
+[Performance] WinEditorMain.CurlRequestInitialize                         :        1 samples, Peak.   301 us (1.0x), Avg.   301 us, Total. 301.2 us (0.0%)
+[Performance] WinEditorMain.SetupLogFile                                  :        1 samples, Peak.   943 us (1.0x), Avg.   943 us, Total. 943.2 us (0.0%)
+[Performance] WinEditorMain.RunNativeTestsIfRequiredAndExit               :        1 samples, Peak.   200 ns (1.0x), Avg.   200 ns, Total. 200.0 ns (0.0%)
+[Performance] WinEditorMain.Licensing                                     :        1 samples, Peak.  2.95 s (1.0x), Avg.  2.95 s, Total. 2.948 s (38.4%)
+[Performance] WinEditorMain.InitializeCrashHandler                        :        1 samples, Peak.  16.1 ms (1.0x), Avg.  16.1 ms, Total. 16.15 ms (0.2%)
+[Performance] WinEditorMain.CreateApplication                             :        1 samples, Peak.  82.2 us (1.0x), Avg.  82.2 us, Total. 82.20 us (0.0%)
+[Performance] Application.InitializeProject                               :        1 samples, Peak.  3.83 s (1.0x), Avg.  3.83 s, Total. 3.830 s (49.8%)
+[Performance] Application.PackageManager.StartServer                      :        1 samples, Peak.  4.52 ms (1.0x), Avg.  4.52 ms, Total. 4.524 ms (0.1%)
+[Performance] Application.AcquireProjectLock                              :        1 samples, Peak.  1.44 ms (1.0x), Avg.  1.44 ms, Total. 1.436 ms (0.0%)
+[Performance] Application.InitializeEngineNoGraphics                      :        1 samples, Peak.  9.96 ms (1.0x), Avg.  9.96 ms, Total. 9.958 ms (0.1%)
+[Performance] Application.PackageManager.Initialize                       :        1 samples, Peak.  1.07 s (1.0x), Avg.  1.07 s, Total. 1.067 s (13.9%)
+[Performance] CurlRequestCheck                                            :       19 samples, Peak.  45.2 us (6.4x), Avg.  7.03 us, Total. 133.6 us (0.0%)
+[Performance] VersionControl.Task.Wait                                    :        1 samples, Peak.  6.10 us (1.0x), Avg.  6.10 us, Total. 6.100 us (0.0%)
+[Performance] Application.EngineGraphics.Initialize                       :        1 samples, Peak.   266 ms (1.0x), Avg.   266 ms, Total. 265.8 ms (3.5%)
+[Performance] Application.GI.Initialize                                   :        1 samples, Peak.  2.13 ms (1.0x), Avg.  2.13 ms, Total. 2.134 ms (0.0%)
+[Performance] Application.LoadAllDefaultResourcesFromEditor               :        1 samples, Peak.  1.49 ms (1.0x), Avg.  1.49 ms, Total. 1.486 ms (0.0%)
+[Performance] Application.LoadMonoAssemblies                              :        1 samples, Peak.   463 ms (1.0x), Avg.   463 ms, Total. 463.1 ms (6.0%)
+[Performance] RestoreManagedReferences                                    :        2 samples, Peak.  47.4 ms (2.0x), Avg.  23.7 ms, Total. 47.42 ms (0.6%)
+[Performance] ProcessService.EditorAfterLoadAllAssemblies                 :        2 samples, Peak.   234 us (1.1x), Avg.   206 us, Total. 411.8 us (0.0%)
+[Performance] Application.ReadLicenseInfo                                 :        1 samples, Peak.  82.5 ms (1.0x), Avg.  82.5 ms, Total. 82.51 ms (1.1%)
+[Performance] Application.InitialScriptRefresh                            :        1 samples, Peak.   726 ms (1.0x), Avg.   726 ms, Total. 725.6 ms (9.4%)
+[Performance] Compiling Scripts                                           :        1 samples, Peak.  15.7 ms (1.0x), Avg.  15.7 ms, Total. 15.74 ms (0.2%)
+[Performance] Application.AssetDatabase.Refresh                           :        1 samples, Peak.   273 ms (1.0x), Avg.   273 ms, Total. 273.3 ms (3.6%)
+[Performance] AssetDatabase.Refresh                                       :        1 samples, Peak.   273 ms (1.0x), Avg.   273 ms, Total. 273.2 ms (3.6%)
+[Performance] AssetDatabase.ImportAssets                                  :        1 samples, Peak.   700 ns (1.0x), Avg.   700 ns, Total. 700.0 ns (0.0%)
+[Performance] RetainedMode.OnPostprocessAllAssets                         :        1 samples, Peak.  4.34 ms (1.0x), Avg.  4.34 ms, Total. 4.340 ms (0.1%)
+[Performance] EditorAtlasMonitorInjector.OnPostprocessAllAssets           :        1 samples, Peak.  1.23 ms (1.0x), Avg.  1.23 ms, Total. 1.231 ms (0.0%)
+[Performance] SpeedTreePostProcessor.OnPostprocessAllAssets               :        1 samples, Peak.  2.26 ms (1.0x), Avg.  2.26 ms, Total. 2.262 ms (0.0%)
+[Performance] AudioMixerPostprocessor.OnPostprocessAllAssets              :        1 samples, Peak.   290 us (1.0x), Avg.   290 us, Total. 289.6 us (0.0%)
+[Performance] AssetEvents.OnPostprocessAllAssets                          :        2 samples, Peak.   248 us (1.7x), Avg.   144 us, Total. 287.4 us (0.0%)
+[Performance] ModelImporterPostProcessor.OnPostprocessAllAssets           :        1 samples, Peak.  65.8 ms (1.0x), Avg.  65.8 ms, Total. 65.85 ms (0.9%)
+[Performance] StyleCatalogPostProcessor.OnPostprocessAllAssets            :        1 samples, Peak.  80.8 ms (1.0x), Avg.  80.8 ms, Total. 80.82 ms (1.1%)
+[Performance] BuildCatalog                                                :        1 samples, Peak.  79.9 ms (1.0x), Avg.  79.9 ms, Total. 79.90 ms (1.0%)
+[Performance] Application.ImportAssetsWithMismatchingAssetImporterVersion :        1 samples, Peak.   114 ms (1.0x), Avg.   114 ms, Total. 114.2 ms (1.5%)
+[Performance] Application.SyncCurrentColorSpace                           :        1 samples, Peak.  62.0 ms (1.0x), Avg.  62.0 ms, Total. 62.01 ms (0.8%)
+[Performance] Application.OnUsbDevicesChanged                             :        1 samples, Peak.  4.27 ms (1.0x), Avg.  4.27 ms, Total. 4.267 ms (0.1%)
+[Performance] Application.AssetInstanceCacheUpdate                        :        1 samples, Peak.   300 ns (1.0x), Avg.   300 ns, Total. 300.0 ns (0.0%)
+[Performance] Application.UnityExtensions.Initialize                      :        1 samples, Peak.  1.48 ms (1.0x), Avg.  1.48 ms, Total. 1.480 ms (0.0%)
+[Performance] Application.InitializeManagedCompilationPipeline            :        1 samples, Peak.  5.82 ms (1.0x), Avg.  5.82 ms, Total. 5.821 ms (0.1%)
+[Performance] Application.ExecuteStartups                                 :        1 samples, Peak.  43.6 ms (1.0x), Avg.  43.6 ms, Total. 43.63 ms (0.6%)
+[Performance] Gizmo.RebuildRenderers                                      :        1 samples, Peak.  39.3 ms (1.0x), Avg.  39.3 ms, Total. 39.34 ms (0.5%)
+[Performance] Gizmo.AddGizmoRenderers                                     :       13 samples, Peak.  1.00 ms (7.5x), Avg.   134 us, Total. 1.740 ms (0.0%)
+[Performance] Application.InitializeMenu                                  :        1 samples, Peak.  26.2 ms (1.0x), Avg.  26.2 ms, Total. 26.23 ms (0.3%)
+[Performance] UpdateAllMenus                                              :        1 samples, Peak.  24.9 ms (1.0x), Avg.  24.9 ms, Total. 24.91 ms (0.3%)
+[Performance] Application.editorInitializingProject                       :        1 samples, Peak.  11.7 us (1.0x), Avg.  11.7 us, Total. 11.70 us (0.0%)
+[Performance] GUIView.RepaintAll.PlayerLoopController                     :        1 samples, Peak.  1.20 us (1.0x), Avg.  1.20 us, Total. 1.200 us (0.0%)
+[Performance] Application.InvokeFinishedLoadingProject                    :        1 samples, Peak.   141 ms (1.0x), Avg.   141 ms, Total. 140.6 ms (1.8%)
+[Performance] ProcessService.OnProjectLoaded                              :        1 samples, Peak.  26.4 us (1.0x), Avg.  26.4 us, Total. 26.40 us (0.0%)
+[Performance] Inspector.InitOrRebuild                                     :        1 samples, Peak.   501 us (1.0x), Avg.   501 us, Total. 501.4 us (0.0%)
+Releasing render texture that is set to be RenderTexture.active!
+Setting up 10 worker threads for Enlighten.
+  Thread -> id: 8070 -> priority: 1 
+  Thread -> id: 8654 -> priority: 1 
+  Thread -> id: 354c -> priority: 1 
+  Thread -> id: 7418 -> priority: 1 
+  Thread -> id: 6324 -> priority: 1 
+  Thread -> id: 4034 -> priority: 1 
+  Thread -> id: 869c -> priority: 1 
+  Thread -> id: 4a60 -> priority: 1 
+  Thread -> id: 4a9c -> priority: 1 
+  Thread -> id: 9554 -> priority: 1 
+[Licensing::IpcConnector] License Notification channel disconnected successfully.
+[Licensing::IpcConnector] License Client channel disconnected successfully.
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+Exiting batchmode successfully now!
+Exiting without the bug reporter. Application will terminate with return code 0

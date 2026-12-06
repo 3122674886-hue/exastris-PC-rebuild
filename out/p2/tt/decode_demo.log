@@ -1,0 +1,35 @@
+  decode fail pid=-9000873617809670891 AkRoomPortalEx: array length 1420943856 at 60
+  decode fail pid=-5480225212031887097 AkRoomPortalEx: array length -38304922 at 60
+  decode fail pid=-3003582401217716119 AkRoomPortalEx: array length 389010674 at 60
+decoded 3967 objects, 8 failed
+wrote out/p2/tt/demo_c03_town.json
+{
+ "path_id": -9214471438056059364,
+ "class": "EntityUtils.Entity",
+ "data": {
+  "_gameObject": {
+   "file": 0,
+   "path": 5082159409414264789
+  },
+  "_script": {
+   "file": 0,
+   "path": -296452418598102591
+  },
+  "_name": ""
+ }
+}
+{
+ "path_id": -9211113772735617505,
+ "class": "EntityComp_MovementCollider_BattleFieldWall",
+ "data": {
+  "_gameObject": {
+   "file": 0,
+   "path": 616374268148153939
+  },
+  "_script": {
+   "file": 0,
+   "path": 2787876043689482703
+  },
+  "_name": ""
+ }
+}

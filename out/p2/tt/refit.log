@@ -1,0 +1,9 @@
+
+ {'empty ok': 26, 'ok': 725, 'no solution': 291, 'no metadata': 5, 'empty bad': 9, 'poor': 2} 3s
+wrote D:\harnessworking\exastris\out\p2\tt\fit_report.json
+{'no_common_layout': 261, 'no_metadata': 5, 'ok': 30, 'empty_mismatch': 8, 'weak': 2, 'poor': 1} 41s
+wrote D:\harnessworking\exastris\out\p2\tt\fit_report.json
+exported 757 classes -> D:\harnessworking\exastris\out\p2\tt\typetree.json
+objects covered: 144693 / 196716 = 73.6%
+classes with no live objects: 0
+757 classes, 21415 nodes -> D:\harnessworking\exastris\out\p2\tt\typetree_unity.json

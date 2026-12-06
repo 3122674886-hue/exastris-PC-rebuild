@@ -1,0 +1,32 @@
+{
+ "hot_update": {
+  "manifest": "raw/files/Download/files_list.json",
+  "versionId": "20241223213635oDdvGf",
+  "time": 20241223213635,
+  "isFullVersion": true,
+  "platform": "Android",
+  "zipDatas": 14,
+  "fileDatas": 31289,
+  "abEntries": 19500
+ },
+ "apk": {
+  "path": "raw/base.apk",
+  "size": 1337814582,
+  "sha256": "7e1d2cd4bfc3467bdfb1d5fc5cd165336eaee7f6564265363cec279b0eb7cbb0"
+ },
+ "bundles": {
+  "apk": {
+   "bundles": 7226,
+   "bytes": 400800460
+  },
+  "hot": {
+   "bundles": 12274,
+   "bytes": 4719401155
+  }
+ },
+ "files_by_source": {
+  "apk": 250587,
+  "hot": 1116529
+ },
+ "note": "md5/size per hot-update bundle come from files_list.json; APK bundles have no external manifest, so their identity is the APK sha256 + in-zip path."
+}

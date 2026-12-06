@@ -1,0 +1,18 @@
+{
+ "SceneItemSpawnNode": {
+  "cls": "SceneItemSpawnNode",
+  "ns": "GamePlayTool",
+  "objects": 3096,
+  "samples": 2,
+  "old": null,
+  "new": "no_layout"
+ },
+ "DialogueTreeController": {
+  "cls": "DialogueTreeController",
+  "ns": "NodeCanvas.DialogueTrees",
+  "objects": 2198,
+  "samples": 2,
+  "old": null,
+  "new": "no_layout"
+ }
+}

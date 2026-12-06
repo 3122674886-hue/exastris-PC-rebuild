@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>来自星尘 · PC 资源浏览器</title>
+<link rel="stylesheet" href="./style.css" />
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }
+</script>
+</head>
+<body>
+<header id="top">
+  <div class="brand">
+    <span class="logo">来自星尘</span>
+    <span class="sub">EX ASTRIS · PC ASSET BROWSER</span>
+  </div>
+  <div class="searchwrap">
+    <input id="q" type="search" placeholder="搜索资源名 / 路径，例如 scene001、p_c02、bt_battle" autocomplete="off" spellcheck="false" />
+    <span id="qcount" class="qcount"></span>
+  </div>
+  <div id="chips" class="chips"></div>
+  <div id="stats" class="stats"></div>
+</header>
+
+<main id="layout">
+  <aside id="side">
+    <div class="sidehead">目录</div>
+    <div id="tree" class="tree"></div>
+  </aside>
+
+  <section id="listwrap">
+    <div class="listhead">
+      <span id="crumb">全部资源</span>
+      <span id="listinfo" class="dim"></span>
+    </div>
+    <div id="list" class="list"><div id="spacer"></div></div>
+  </section>
+
+  <section id="preview">
+    <div id="pv-head" class="pv-head">
+      <div id="pv-name" class="pv-name">未选择资源</div>
+      <div id="pv-meta" class="pv-meta">在左侧列表中点击任意一项以预览</div>
+    </div>
+    <div id="pv-body" class="pv-body">
+      <div class="empty">← 点击左侧资源查看</div>
+    </div>
+    <div id="pv-foot" class="pv-foot"></div>
+  </section>
+</main>
+
+<div id="hint" class="hint">加载索引中…</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

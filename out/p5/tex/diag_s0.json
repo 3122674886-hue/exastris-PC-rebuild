@@ -1,0 +1,30 @@
+{
+ "jobs": 8,
+ "wave": 1,
+ "files": 13196,
+ "shards": [
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s0",
+   "ok": 1650,
+   "failed": 0,
+   "totalMs": 488755,
+   "copyMs": 3184,
+   "importMs": 64,
+   "settingsMs": 485507
+  }
+ ],
+ "ok": 1650,
+ "failed": 0,
+ "totalMs": 488755,
+ "runs": [
+  {
+   "i": 0,
+   "exit": 0,
+   "bytes": 276938,
+   "peak": 1761
+  }
+ ],
+ "wallSeconds": 511.5,
+ "perTextureSeconds": 0.296,
+ "wallPerTextureSeconds": 0.31
+}

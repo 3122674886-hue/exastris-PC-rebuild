@@ -1,0 +1,8 @@
+bundles          19500 (parsed ok 19500), by source {'apk': 7226, 'hot': 12274}
+  manifest md5   19500, size mismatch 0
+  with externals 14581, resolved 134148
+objects          1366822
+container assets 61180 (55839 distinct paths)
+files            1367118 (linked 1367116, 100.0%)
+duplicate files  35358, reclaimable 215.7 MB
+top classes      GameObject:377053, Transform:357276, MonoBehaviour:196716, BoxCollider:74953, MeshFilter:69584, MeshRenderer:69042, ParticleSystemRenderer:33126, ParticleSystem:33105, MonoScript:25797, RectTransform:19777, AssetBundle:19500, Mesh:15085, CanvasRenderer:14425, Texture2D:11704, MeshCollider:9392, Material:7698, AnimationClip:6348, ShaderVariantCollection:4277, NavMeshObstacle:3191, Sprite:2760

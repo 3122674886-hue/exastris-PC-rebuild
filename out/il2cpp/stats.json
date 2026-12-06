@@ -1,0 +1,15 @@
+{
+  "types": 18943,
+  "methods": 125980,
+  "fields": 103533,
+  "params": 129414,
+  "props": 20960,
+  "events": 253,
+  "images": 104,
+  "unresolved_type_refs": 484,
+  "methods_with_rva": 112502,
+  "methods_no_body": 13305,
+  "methods_unmapped": 173,
+  "dump_lines": 630465,
+  "dump_bytes": 25426761
+}

@@ -1,0 +1,27 @@
+20/496 ok=20 fail=0 21s
+40/496 ok=40 fail=0 43s
+60/496 ok=60 fail=0 69s
+80/496 ok=80 fail=0 91s
+100/496 ok=100 fail=0 113s
+120/496 ok=120 fail=0 136s
+140/496 ok=140 fail=0 158s
+160/496 ok=160 fail=0 180s
+180/496 ok=180 fail=0 202s
+200/496 ok=200 fail=0 224s
+220/496 ok=220 fail=0 246s
+240/496 ok=240 fail=0 268s
+260/496 ok=260 fail=0 290s
+280/496 ok=280 fail=0 313s
+300/496 ok=300 fail=0 336s
+320/496 ok=320 fail=0 358s
+340/496 ok=340 fail=0 380s
+360/496 ok=360 fail=0 402s
+380/496 ok=380 fail=0 425s
+400/496 ok=400 fail=0 447s
+420/496 ok=420 fail=0 469s
+440/496 ok=440 fail=0 491s
+460/496 ok=460 fail=0 513s
+480/496 ok=480 fail=0 535s
+496/496 ok=496 fail=0 554s
+done 496 bundles: ok=496 fail=0 skipped=0 in 553.8s -> D:\tools\test\ui_ab
+manifest: D:\tools\test\manifest.jsonl

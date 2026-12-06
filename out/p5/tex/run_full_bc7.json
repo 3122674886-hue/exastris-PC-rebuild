@@ -1,0 +1,84 @@
+{
+ "jobs": 8,
+ "files": 11370,
+ "shards": [
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s0",
+   "ok": 1422,
+   "failed": 0,
+   "totalMs": 2366800,
+   "copyMs": 22574,
+   "importMs": 124924,
+   "settingsMs": 2219183
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s1",
+   "ok": 1422,
+   "failed": 0,
+   "totalMs": 2389825,
+   "copyMs": 22567,
+   "importMs": 124954,
+   "settingsMs": 2242294
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s2",
+   "ok": 1421,
+   "failed": 0,
+   "totalMs": 2401909,
+   "copyMs": 22695,
+   "importMs": 124712,
+   "settingsMs": 2254496
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s3",
+   "ok": 1421,
+   "failed": 0,
+   "totalMs": 2378488,
+   "copyMs": 22597,
+   "importMs": 124653,
+   "settingsMs": 2231105
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s4",
+   "ok": 1421,
+   "failed": 0,
+   "totalMs": 2402083,
+   "copyMs": 22696,
+   "importMs": 124737,
+   "settingsMs": 2254640
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s5",
+   "ok": 1421,
+   "failed": 0,
+   "totalMs": 2406748,
+   "copyMs": 22622,
+   "importMs": 127463,
+   "settingsMs": 2256660
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s6",
+   "ok": 1421,
+   "failed": 0,
+   "totalMs": 2404283,
+   "copyMs": 22574,
+   "importMs": 125329,
+   "settingsMs": 2256373
+  },
+  {
+   "shard": "D:\\Desktop\\ExAstris\\tmp\\texshards\\s7",
+   "ok": 1421,
+   "failed": 0,
+   "totalMs": 2402790,
+   "copyMs": 22582,
+   "importMs": 126564,
+   "settingsMs": 2253636
+  }
+ ],
+ "ok": 11370,
+ "failed": 0,
+ "totalMs": 19152926,
+ "wallSeconds": 2488.4,
+ "perTextureSeconds": 1.685,
+ "wallPerTextureSeconds": 0.219
+}

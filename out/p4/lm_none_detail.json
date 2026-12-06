@@ -1,0 +1,20 @@
+{
+ "light": {
+  "M_C01_POI_RailwayStation_1_Object_Light_01": 17
+ },
+ "plain": {
+  "DefaultMaterial": 1,
+  "M_Smoke102_00_03": 3,
+  "M_Smoke350_00_50": 14
+ },
+ "water": {
+  "M_C01_Station_Water_002": 7,
+  "M_C01_Station_Water_001": 8
+ },
+ "cloud": {
+  "M_C01_Clouds_001_01": 2,
+  "M_C01_Clouds_002_01": 4,
+  "M_C01_Clouds_002_03": 2,
+  "M_C01_Clouds_002_05": 2
+ }
+}
